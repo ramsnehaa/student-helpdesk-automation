@@ -1,20 +1,48 @@
 # Student Helpdesk Automation
 
-**Every helpdesk reply hands out part of a student's private record. This system is designed around that fact.**
-
-It takes a student's email from inbox to personal reply and log entry, using three AI agents, three RPA robots and one human review. The agent that reads the email cannot open the records. The agent that writes the reply sees neither.
+**Answers student emails about fees, exams and attendance from their own records, with an administrator reviewing every case. Built for university helpdesk teams.**
 
 `UiPath Automation Cloud` `BPMN` `Agent Builder` `Action Center` `UiPath Apps` `Gmail` `Google Sheets`
 
-[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [The idea](#the-idea) · [The proof](#the-proof) · [See the output](#see-it-work) · [Import it](#run-it-yourself)
+[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [How it works](#how-it-works) · [Key decision](#key-decision-no-agent-holds-everything) · [Results](#results) · [Run it](#run-it)
+
+## The problem
+
+"Can I sit my exam?" "How much of my fee is left?" The answers already sit in the student record, but each reply is manual work: open the mailbox, find the student, check the right fields, write the email, note it down.
+
+Every reply also hands out part of a private record, so speed alone is not enough. The wrong student must not get the wrong data.
+
+## What I built
+
+I designed and built the complete solution:
+
+- **1 BPMN process** that runs the case from start to finish
+- **3 AI agents** that classify the email, find the student's data and write the reply
+- **3 RPA workflows** that read the email, send the reply and log the case
+- **1 approval app** where an administrator reviews the case
+
+## How it works
 
 ![The BPMN process in UiPath Studio Web: seven steps from email intake to log](docs/images/bpmn-process.png)
 
-## The idea
+1. **Read:** a robot picks up an unread email from Gmail.
+2. **Classify:** an agent sorts it into one of 8 categories and explains why.
+3. **Look up:** an agent finds the student and selects only the fields that category needs.
+4. **Review:** the process pauses until an administrator completes the case in Action Center.
+5. **Reply:** an agent writes the answer from those fields, and a robot sends it.
+6. **Log:** a robot records the time, category, summary, status and reply in Google Sheets.
 
-The simplest AI helpdesk is one agent with the inbox, the student database and a send button. It is quick to build, and it means a stranger's email and everyone's records meet inside the same prompt.
+**The review step**
 
-I split that agent into three, so that no single one holds everything:
+<img src="docs/images/admin-review.png" width="620" alt="Approval form showing the extraction status, the agent's explanation, a reviewer comment and the Approve, Reject and Manual Handling buttons">
+
+**The reply the student received**
+
+<img src="docs/images/reply-email.png" width="760" alt="Reply email telling the student that their attendance is 72% and does not meet the exam eligibility criteria">
+
+## Key decision: no agent holds everything
+
+The simplest design is one agent with the inbox, the student database and a send button. It also puts a stranger's email and everyone's records inside the same prompt. I split the work so that no agent has all three:
 
 | | Reads the student's email | Can open student records | Writes the reply |
 |---|:---:|:---:|:---:|
@@ -22,15 +50,20 @@ I split that agent into three, so that no single one holds everything:
 | Extraction agent | No | **Yes** | No |
 | Response agent | No | No | **Yes** |
 
-What that changes:
+Records are looked up by the address the email came from, not by a name or ID typed in the message.
 
-- **Asking for someone else's record is not how lookup works.** The record is found by the address the email came from, not by a name or ID written in the message.
-- **The reply contains little beyond the answer.** A student record has 21 columns. The exam reply in the log used 2 of them, and the fee reply used 4.
-- **A person sits between the lookup and the reply.** Every case pauses in Action Center.
+**The cost:** three agents to run and maintain instead of one, and the response agent cannot see how the student worded the question.
 
-## The proof
+## Results
 
-These are properties of the shipped package, so you can check them without a UiPath account. [`verify/check_claims.py`](verify/check_claims.py) opens the solution zip, reads the process and agent definitions, and compares the logged replies with the student records.
+| What I checked | Result | Based on |
+|---|---|---|
+| Facts in the replies match the student record | **6 of 6** | 2 logged cases: one exam, one fee |
+| Student data used in a reply | **2 and 4 of 21 columns** | The same 2 cases |
+| Time from start to finish, including human review | **1 min 49 s** | 1 recorded run |
+| Data separation in the table above | **Holds** | The process and agent files in the solution package |
+
+**How I tested:** I sent emails to a live Gmail inbox and ran them through the full process, using 20 invented student records. A script then compares the logged replies with the records and checks the data separation. You can run it without a UiPath account:
 
 ```console
 $ python verify/check_claims.py
@@ -42,50 +75,20 @@ PASS - Administrator review comes before writing and sending
 PASS - Facts in the logged replies match the records: 6 of 6
 ```
 
-The last line covers the two cases in the sample log. It shows that those replies are correct; it is not an accuracy score.
+This is a small test of a working prototype, not an accuracy score. Next is a 40-email labelled test across all 8 categories.
 
-## See it work
+## What does not work yet
 
-One case from the recorded demo, using invented student data.
+- **Reject does not stop the reply.** The administrator's decision is saved, but all three buttons lead to the same next step. The fix is a gateway after the review.
+- **The administrator does not see the final email.** Review happens before the reply is written.
+- **Unknown senders are not routed to a person.** "Student Not Found" follows the same path as every other case.
+- **Runs are started by hand**, one email at a time.
+- **The sample data is too uniform.** All 20 students are marked not eligible for exams, so the "eligible" answer is untested.
+- **Lookup trusts the sender's address**, so it relies on the mail provider to block spoofed emails.
 
-**1. The student asks** whether they can appear for the end-semester exam.
+## Run it
 
-**2. The agents prepare the case.** It is classified as *Exam Eligibility*, with a reason, and the matching student record is found.
-
-**3. The process pauses for an administrator.**
-
-<img src="docs/images/admin-review.png" width="620" alt="Approval form showing the extraction status, the agent's explanation, a reviewer comment and the Approve, Reject and Manual Handling buttons">
-
-**4. The student gets a specific answer**, not a template acknowledgement.
-
-<img src="docs/images/reply-email.png" width="760" alt="Reply email telling the student that their attendance is 72% and does not meet the exam eligibility criteria">
-
-**5. The case is logged** with its timestamp, category, summary, status and the full reply. See [the log](sample-data/QueriesAddressed.xlsx).
-
-The recorded run took **1 min 49 s** from process start to finish, including the human review.
-
-## How it is built
-
-| Component | Type | Job |
-|---|---|---|
-| `AgenticFlow` | BPMN process | Runs all seven steps and passes data between them |
-| `StudentHelpDeskProcessor` | RPA workflow | Reads an unread Gmail message |
-| `ClassifyCategoryAgent` | AI agent | Picks a category and explains the choice |
-| `DataExtractionAgent` | AI agent | Finds the student and selects the relevant fields |
-| `AdminApprovalApp` | UiPath App | Presents the case and captures the decision and comment |
-| `MailResponseAgent` | AI agent | Writes the subject and body |
-| `SendEmailResponse` | RPA workflow | Sends the reply through Gmail |
-| `ListOfEmailsSent` | RPA workflow | Writes the case to Google Sheets |
-
-The agents handle fee, exam eligibility, attendance, certificate, hostel, library fine and placement queries, plus an *Other* category.
-
-### Other design decisions
-
-- **Agents interpret, robots act.** Language work goes to agents. Sending and logging are fixed RPA steps, so they behave the same way every time.
-- **Typed hand-offs.** Each agent has a defined input and output schema, so a wrong result can be traced to its step.
-- **What the split does not cover.** The classifier's short explanation is passed on to the extraction agent, and lookup trusts the sender's address, so it relies on the mail provider to stop spoofing.
-
-## Run it yourself
+**Demo:** [video on LinkedIn](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP)
 
 You need a UiPath Automation Cloud tenant with Studio Web, Agent Builder and Action Center, plus a Google account.
 
@@ -96,14 +99,6 @@ You need a UiPath Automation Cloud tenant with Studio Web, Agent Builder and Act
 5. Create a Google Sheet with the same columns as [`QueriesAddressed.xlsx`](sample-data/QueriesAddressed.xlsx) and select it in `ListOfEmailsSent`.
 6. Send a test email, run `AgenticFlow` and complete the task in Action Center.
 
-## Status and roadmap
+---
 
-Working prototype, version 1.0.0, run on sample data. Next:
-
-- Route Reject and Manual Handling to their own paths. The decision is captured today, but all three outcomes continue to the reply.
-- Start on email arrival. Runs are started manually today, one email at a time.
-- Measure classification accuracy on a labelled test set.
-
-## Author
-
-Designed and built by **Sneha Ram**, UiPath Student Developer Champion. [LinkedIn](https://www.linkedin.com/in/ram-sneha/) · [GitHub](https://github.com/ramsnehaa)
+**Sneha Ram**, UiPath Student Developer Champion · [LinkedIn](https://www.linkedin.com/in/ram-sneha/) · [GitHub](https://github.com/ramsnehaa)
