@@ -66,16 +66,6 @@ The recorded run took **1 min 49 s** from process start to finish, including the
 
 ## How it is built
 
-```mermaid
-flowchart LR
-    A["Read email<br/>(robot)"] --> B["Classify<br/>(agent)"]
-    B --> C["Extract student data<br/>(agent)"]
-    C --> D{{"Administrator review<br/>(person)"}}
-    D --> E["Write reply<br/>(agent)"]
-    E --> F["Send email<br/>(robot)"]
-    F --> G["Log case<br/>(robot)"]
-```
-
 | Component | Type | Job |
 |---|---|---|
 | `AgenticFlow` | BPMN process | Runs all seven steps and passes data between them |
