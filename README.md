@@ -75,16 +75,20 @@ PASS - Administrator review comes before writing and sending
 PASS - Facts in the logged replies match the records: 6 of 6
 ```
 
-This is a small test of a working prototype, not an accuracy score. Next is a 40-email labelled test across all 8 categories.
+This is a small test of a working prototype, not an accuracy score. A 40-email labelled test across all 8 categories is [in progress](#in-progress).
 
-## What does not work yet
+## In progress
 
-- **Reject does not stop the reply.** The administrator's decision is saved, but all three buttons lead to the same next step. The fix is a gateway after the review.
-- **The administrator does not see the final email.** Review happens before the reply is written.
-- **Unknown senders are not routed to a person.** "Student Not Found" follows the same path as every other case.
-- **Runs are started by hand**, one email at a time.
-- **The sample data is too uniform.** All 20 students are marked not eligible for exams, so the "eligible" answer is untested.
-- **Lookup trusts the sender's address**, so it relies on the mail provider to block spoofed emails.
+Version 1.0.0 runs end to end, from email to logged reply. Testing it showed me what to improve, and these updates are in progress:
+
+| Area | Version 1.0.0 | Update in progress |
+|---|---|---|
+| Review decision | Approve, Reject and Manual Handling are saved, but all three continue to the reply | A gateway that stops rejected cases and sends manual ones to staff |
+| Reply preview | The administrator reviews the case before the reply is written | Show the drafted reply for approval before it is sent |
+| Unknown senders | "Student Not Found" follows the normal path | Route these cases to a person |
+| Starting a run | Started by hand, one email at a time | Start automatically when an email arrives |
+| Test data | All 20 sample students are marked not eligible for exams | Add eligible students and run the 40-email test |
+| Sender identity | Lookup trusts the sender's address | Add a sender check before any record is opened |
 
 ## Run it
 
