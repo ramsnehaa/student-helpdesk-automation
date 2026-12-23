@@ -1,26 +1,48 @@
 # Student Helpdesk Automation
 
-**A student emails a question. Three AI agents and three RPA robots read it, find the right record, bring in an administrator, send a personal reply and log the case.**
+**Every helpdesk reply hands out part of a student's private record. This system is designed around that fact.**
+
+It takes a student's email from inbox to personal reply and log entry, using three AI agents, three RPA robots and one human review. The agent that reads the email cannot open the records. The agent that writes the reply sees neither.
 
 `UiPath Automation Cloud` `BPMN` `Agent Builder` `Action Center` `UiPath Apps` `Gmail` `Google Sheets`
 
-[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [See the output](#see-it-work) · [How it is built](#how-it-is-built) · [Import it](#run-it-yourself)
+[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [The idea](#the-idea) · [The proof](#the-proof) · [See the output](#see-it-work) · [Import it](#run-it-yourself)
 
 ![The BPMN process in UiPath Studio Web: seven steps from email intake to log](docs/images/bpmn-process.png)
 
-## Why it matters
+## The idea
 
-"Can I sit my exam?" "How much of my fee is left?" The answers already exist in the student record. The delay comes from the work around them: open the mailbox, find the student, check the right fields, write a reply, note it down.
+The simplest AI helpdesk is one agent with the inbox, the student database and a send button. It is quick to build, and it means a stranger's email and everyone's records meet inside the same prompt.
 
-This system does that work and gives the administrator a prepared case to review.
+I split that agent into three, so that no single one holds everything:
 
-| Step | By hand | With this system |
-|---|---|---|
-| Read and sort the email | Staff | Classification agent, 8 categories |
-| Find the student's details | Staff search the records | Extraction agent matches the sender's email |
-| Review the case | Staff | **Administrator, in one form** |
-| Write the reply | Staff | Response agent, from the extracted fields |
-| Send and record it | Staff | Two RPA workflows |
+| | Reads the student's email | Can open student records | Writes the reply |
+|---|:---:|:---:|:---:|
+| Classification agent | **Yes** | No | No |
+| Extraction agent | No | **Yes** | No |
+| Response agent | No | No | **Yes** |
+
+What that changes:
+
+- **Asking for someone else's record is not how lookup works.** The record is found by the address the email came from, not by a name or ID written in the message.
+- **The reply contains little beyond the answer.** A student record has 21 columns. The exam reply in the log used 2 of them, and the fee reply used 4.
+- **A person sits between the lookup and the reply.** Every case pauses in Action Center.
+
+## The proof
+
+These are properties of the shipped package, so you can check them without a UiPath account. [`verify/check_claims.py`](verify/check_claims.py) opens the solution zip, reads the process and agent definitions, and compares the logged replies with the student records.
+
+```console
+$ python verify/check_claims.py
+PASS - Only the classifier receives the student's email text
+PASS - Records are looked up by the sender's address
+PASS - Only the extraction agent is connected to student records
+PASS - The reply agent receives the extracted fields and nothing else
+PASS - Administrator review comes before writing and sending
+PASS - Facts in the logged replies match the records: 6 of 6
+```
+
+The last line covers the two cases in the sample log. It shows that those replies are correct; it is not an accuracy score.
 
 ## See it work
 
@@ -67,12 +89,11 @@ flowchart LR
 
 The agents handle fee, exam eligibility, attendance, certificate, hostel, library fine and placement queries, plus an *Other* category.
 
-### Design decisions
+### Other design decisions
 
 - **Agents interpret, robots act.** Language work goes to agents. Sending and logging are fixed RPA steps, so they behave the same way every time.
-- **Three focused agents, not one large one.** Each has a single job with a typed input and output, so a wrong result can be traced to its step.
-- **Replies are grounded in the record.** The response agent receives only the extracted fields and is instructed to use nothing else.
-- **A person is part of the process.** Replies can contain fee and eligibility details, so every case pauses in Action Center.
+- **Typed hand-offs.** Each agent has a defined input and output schema, so a wrong result can be traced to its step.
+- **What the split does not cover.** The classifier's short explanation is passed on to the extraction agent, and lookup trusts the sender's address, so it relies on the mail provider to stop spoofing.
 
 ## Run it yourself
 
