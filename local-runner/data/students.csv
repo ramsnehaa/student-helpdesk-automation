@@ -1,0 +1,501 @@
+StudentID,FullName,Email,FeeTotal,FeePaid,FeeBalance,LastPaymentDate,AttendancePercentage,ExamEligibility,LibraryFine,HostelStatus,PlacementStatus,BonafideIssued
+1001,Meera Iyer,student1@college.example,80000,72085,7915,2026-09-14,91,Eligible,200,Not Applied,Placed,No
+1002,Meera Joshi,student2@college.example,120000,85504,34496,2026-02-15,55,Not Eligible,0,Not Applied,Not Eligible,No
+1003,Kunal Khan,student3@college.example,90000,50568,39432,2026-06-03,72,Not Eligible,200,Not Applied,Not Eligible,No
+1004,Tara Patel,student4@college.example,120000,120000,0,2026-06-12,91,Eligible,120,Waiting,Eligible,No
+1005,Pooja Gill,student5@college.example,120000,60763,59237,2026-09-09,82,Eligible,120,Not Applied,Not Eligible,Yes
+1006,Meera Paul,student6@college.example,90000,11407,78593,2026-08-05,95,Eligible,120,Allotted,Eligible,No
+1007,Kunal Joshi,student7@college.example,120000,76517,43483,2026-09-26,66,Not Eligible,500,Not Applied,Placed,No
+1008,Aarav Das,student8@college.example,120000,43584,76416,2026-03-21,67,Not Eligible,200,Waiting,Placed,No
+1009,Pooja Rao,student9@college.example,100000,39093,60907,2026-09-25,94,Eligible,120,Waiting,Placed,Yes
+1010,Vikram Rao,student10@college.example,100000,17894,82106,2026-03-14,78,Eligible,500,Waiting,Eligible,No
+1011,Riya Singh,student11@college.example,120000,30504,89496,2026-08-01,97,Eligible,0,Allotted,Not Eligible,Yes
+1012,Vikram Bose,student12@college.example,90000,86405,3595,2026-03-01,52,Not Eligible,50,Not Applied,Placed,No
+1013,Rohan Joshi,student13@college.example,90000,66994,23006,2026-02-14,87,Eligible,500,Allotted,Eligible,No
+1014,Arjun Gill,student14@college.example,120000,24468,95532,2026-01-04,83,Eligible,120,Allotted,Eligible,No
+1015,Pooja Reddy,student15@college.example,100000,8380,91620,2026-05-15,51,Not Eligible,50,Allotted,Not Eligible,No
+1016,Arjun Paul,student16@college.example,90000,90000,0,2026-06-15,83,Eligible,200,Allotted,Placed,Yes
+1017,Isha Das,student17@college.example,120000,120000,0,2026-09-27,91,Eligible,0,Waiting,Placed,Yes
+1018,Arjun Singh,student18@college.example,120000,7683,112317,2026-03-22,58,Not Eligible,0,Waiting,Not Eligible,No
+1019,Isha Bose,student19@college.example,120000,55224,64776,2026-03-09,69,Not Eligible,120,Waiting,Not Eligible,No
+1020,Pooja Rao,student20@college.example,120000,120000,0,2026-02-17,83,Eligible,200,Waiting,Eligible,Yes
+1021,Samir Reddy,student21@college.example,90000,90000,0,2026-07-18,55,Not Eligible,500,Allotted,Eligible,No
+1022,Arjun Nair,student22@college.example,90000,80016,9984,2026-05-18,84,Eligible,200,Not Applied,Eligible,No
+1023,Vikram Nair,student23@college.example,100000,22382,77618,2026-07-06,56,Not Eligible,0,Not Applied,Eligible,No
+1024,Dev Sahu,student24@college.example,90000,18935,71065,2026-02-10,82,Eligible,50,Allotted,Not Eligible,No
+1025,Vikram Paul,student25@college.example,80000,80000,0,2026-01-02,99,Eligible,0,Allotted,Eligible,No
+1026,Anaya Reddy,student26@college.example,80000,80000,0,2026-08-20,85,Eligible,500,Not Applied,Placed,Yes
+1027,Samir Paul,student27@college.example,120000,33263,86737,2026-02-22,88,Eligible,50,Not Applied,Placed,No
+1028,Diya Paul,student28@college.example,120000,112061,7939,2026-01-10,72,Not Eligible,500,Waiting,Not Eligible,Yes
+1029,Aarav Reddy,student29@college.example,100000,46796,53204,2026-04-18,87,Eligible,0,Not Applied,Eligible,Yes
+1030,Anaya Joshi,student30@college.example,80000,80000,0,2026-01-14,58,Not Eligible,200,Allotted,Not Eligible,No
+1031,Nisha Singh,student31@college.example,120000,106790,13210,2026-03-18,76,Eligible,0,Not Applied,Placed,No
+1032,Aarav Sahu,student32@college.example,100000,34917,65083,2026-09-16,51,Not Eligible,120,Waiting,Not Eligible,Yes
+1033,Vikram Reddy,student33@college.example,80000,77480,2520,2026-09-25,52,Not Eligible,500,Waiting,Eligible,Yes
+1034,Rohan Gill,student34@college.example,90000,34076,55924,2026-06-26,93,Eligible,0,Not Applied,Not Eligible,No
+1035,Samir Sen,student35@college.example,90000,65197,24803,2026-05-07,90,Eligible,0,Not Applied,Not Eligible,Yes
+1036,Riya Das,student36@college.example,120000,51456,68544,2026-03-03,83,Eligible,50,Waiting,Placed,No
+1037,Arjun Joshi,student37@college.example,90000,18205,71795,2026-01-13,51,Not Eligible,120,Not Applied,Placed,Yes
+1038,Kunal Reddy,student38@college.example,80000,80000,0,2026-09-09,96,Eligible,50,Allotted,Placed,Yes
+1039,Tara Bose,student39@college.example,90000,43704,46296,2026-03-13,84,Eligible,0,Not Applied,Placed,Yes
+1040,Isha Patel,student40@college.example,120000,51616,68384,2026-03-11,99,Eligible,200,Allotted,Eligible,Yes
+1041,Kabir Bose,student41@college.example,80000,5261,74739,2026-05-07,73,Not Eligible,200,Allotted,Placed,Yes
+1042,Pooja Nair,student42@college.example,90000,90000,0,2026-02-13,70,Not Eligible,50,Not Applied,Not Eligible,Yes
+1043,Nisha Bose,student43@college.example,100000,70372,29628,2026-08-19,57,Not Eligible,50,Allotted,Eligible,Yes
+1044,Nisha Roy,student44@college.example,120000,39773,80227,2026-06-14,98,Eligible,200,Not Applied,Not Eligible,No
+1045,Samir Iyer,student45@college.example,120000,28166,91834,2026-06-25,62,Not Eligible,50,Waiting,Placed,No
+1046,Rohan Paul,student46@college.example,90000,90000,0,2026-05-11,97,Eligible,0,Waiting,Not Eligible,No
+1047,Vikram Iyer,student47@college.example,100000,100000,0,2026-06-05,90,Eligible,200,Allotted,Not Eligible,No
+1048,Dev Paul,student48@college.example,120000,57356,62644,2026-06-04,51,Not Eligible,500,Waiting,Placed,Yes
+1049,Kunal Roy,student49@college.example,120000,48312,71688,2026-01-09,53,Not Eligible,200,Not Applied,Not Eligible,Yes
+1050,Pooja Sen,student50@college.example,100000,85178,14822,2026-06-01,76,Eligible,0,Allotted,Placed,Yes
+1051,Vikram Bose,student51@college.example,100000,32423,67577,2026-02-18,79,Eligible,500,Allotted,Placed,Yes
+1052,Samir Mehta,student52@college.example,80000,80000,0,2026-03-23,64,Not Eligible,50,Allotted,Placed,No
+1053,Riya Das,student53@college.example,90000,90000,0,2026-03-18,67,Not Eligible,500,Not Applied,Eligible,No
+1054,Pooja Sahu,student54@college.example,100000,46657,53343,2026-08-11,88,Eligible,50,Allotted,Placed,No
+1055,Vikram Rao,student55@college.example,90000,90000,0,2026-04-12,73,Not Eligible,50,Not Applied,Placed,No
+1056,Kabir Joshi,student56@college.example,100000,12102,87898,2026-08-20,76,Eligible,0,Not Applied,Placed,No
+1057,Isha Khan,student57@college.example,120000,49513,70487,2026-09-28,73,Not Eligible,0,Waiting,Placed,No
+1058,Samir Iyer,student58@college.example,80000,33159,46841,2026-04-14,51,Not Eligible,200,Not Applied,Eligible,Yes
+1059,Rohan Reddy,student59@college.example,100000,98898,1102,2026-06-21,81,Eligible,120,Not Applied,Placed,Yes
+1060,Rohan Singh,student60@college.example,90000,25068,64932,2026-01-26,96,Eligible,500,Allotted,Not Eligible,No
+1061,Anaya Singh,student61@college.example,90000,90000,0,2026-08-06,84,Eligible,0,Not Applied,Eligible,Yes
+1062,Aarav Joshi,student62@college.example,90000,86631,3369,2026-04-17,81,Eligible,50,Not Applied,Eligible,No
+1063,Rohan Das,student63@college.example,120000,120000,0,2026-08-01,70,Not Eligible,0,Allotted,Not Eligible,No
+1064,Arjun Khan,student64@college.example,100000,26470,73530,2026-07-22,82,Eligible,120,Allotted,Eligible,Yes
+1065,Anaya Roy,student65@college.example,90000,69822,20178,2026-09-28,63,Not Eligible,120,Not Applied,Not Eligible,No
+1066,Samir Sen,student66@college.example,100000,45462,54538,2026-02-07,90,Eligible,500,Allotted,Eligible,Yes
+1067,Isha Nair,student67@college.example,100000,86551,13449,2026-03-07,94,Eligible,500,Waiting,Eligible,No
+1068,Vikram Joshi,student68@college.example,80000,23989,56011,2026-06-13,91,Eligible,0,Waiting,Placed,No
+1069,Meera Singh,student69@college.example,100000,68985,31015,2026-09-08,58,Not Eligible,50,Waiting,Not Eligible,Yes
+1070,Samir Rao,student70@college.example,100000,94394,5606,2026-06-18,55,Not Eligible,200,Not Applied,Eligible,No
+1071,Diya Khan,student71@college.example,100000,100000,0,2026-09-15,87,Eligible,200,Allotted,Not Eligible,No
+1072,Rohan Patel,student72@college.example,120000,25067,94933,2026-02-13,70,Not Eligible,0,Allotted,Placed,No
+1073,Meera Reddy,student73@college.example,80000,14322,65678,2026-03-10,98,Eligible,120,Allotted,Not Eligible,No
+1074,Riya Das,student74@college.example,90000,72382,17618,2026-08-08,70,Not Eligible,200,Allotted,Not Eligible,Yes
+1075,Aarav Sen,student75@college.example,80000,55019,24981,2026-04-13,80,Eligible,500,Allotted,Placed,No
+1076,Vikram Paul,student76@college.example,90000,73334,16666,2026-01-12,70,Not Eligible,200,Not Applied,Eligible,Yes
+1077,Isha Rao,student77@college.example,100000,81882,18118,2026-07-26,54,Not Eligible,0,Allotted,Not Eligible,No
+1078,Isha Sahu,student78@college.example,80000,11699,68301,2026-06-03,66,Not Eligible,50,Allotted,Eligible,Yes
+1079,Diya Bose,student79@college.example,80000,77050,2950,2026-08-27,92,Eligible,200,Not Applied,Eligible,Yes
+1080,Isha Khan,student80@college.example,120000,120000,0,2026-05-07,55,Not Eligible,0,Waiting,Placed,Yes
+1081,Isha Iyer,student81@college.example,120000,14346,105654,2026-08-27,94,Eligible,0,Not Applied,Not Eligible,Yes
+1082,Aarav Paul,student82@college.example,120000,36757,83243,2026-07-18,52,Not Eligible,0,Waiting,Placed,Yes
+1083,Dev Gill,student83@college.example,90000,78292,11708,2026-05-21,62,Not Eligible,500,Allotted,Not Eligible,Yes
+1084,Nisha Sen,student84@college.example,80000,22077,57923,2026-03-22,86,Eligible,50,Allotted,Not Eligible,Yes
+1085,Kabir Sen,student85@college.example,90000,90000,0,2026-07-22,74,Not Eligible,200,Waiting,Placed,No
+1086,Vikram Iyer,student86@college.example,80000,7754,72246,2026-02-13,91,Eligible,0,Waiting,Placed,Yes
+1087,Dev Roy,student87@college.example,100000,6374,93626,2026-08-19,51,Not Eligible,0,Allotted,Placed,No
+1088,Pooja Nair,student88@college.example,90000,70878,19122,2026-02-05,92,Eligible,0,Not Applied,Placed,No
+1089,Samir Joshi,student89@college.example,90000,38037,51963,2026-03-13,51,Not Eligible,500,Not Applied,Eligible,No
+1090,Samir Khan,student90@college.example,80000,80000,0,2026-07-09,70,Not Eligible,120,Waiting,Placed,No
+1091,Pooja Joshi,student91@college.example,100000,86534,13466,2026-06-27,76,Eligible,0,Allotted,Placed,Yes
+1092,Kunal Iyer,student92@college.example,90000,43596,46404,2026-06-06,95,Eligible,0,Allotted,Not Eligible,Yes
+1093,Tara Gill,student93@college.example,100000,56721,43279,2026-05-12,63,Not Eligible,120,Allotted,Eligible,No
+1094,Isha Paul,student94@college.example,80000,30610,49390,2026-03-15,69,Not Eligible,120,Not Applied,Not Eligible,Yes
+1095,Dev Joshi,student95@college.example,100000,83200,16800,2026-07-08,82,Eligible,500,Not Applied,Placed,No
+1096,Kunal Iyer,student96@college.example,100000,50970,49030,2026-01-14,98,Eligible,200,Waiting,Not Eligible,No
+1097,Aarav Nair,student97@college.example,90000,54533,35467,2026-04-07,72,Not Eligible,0,Waiting,Placed,No
+1098,Arjun Bose,student98@college.example,120000,25617,94383,2026-01-18,77,Eligible,0,Allotted,Eligible,Yes
+1099,Anaya Nair,student99@college.example,120000,120000,0,2026-07-08,88,Eligible,50,Waiting,Eligible,Yes
+1100,Riya Nair,student100@college.example,80000,24750,55250,2026-02-27,79,Eligible,0,Not Applied,Not Eligible,No
+1101,Nisha Singh,student101@college.example,90000,90000,0,2026-08-15,72,Not Eligible,0,Not Applied,Not Eligible,Yes
+1102,Riya Khan,student102@college.example,80000,80000,0,2026-08-16,79,Eligible,0,Waiting,Not Eligible,No
+1103,Riya Khan,student103@college.example,80000,58431,21569,2026-05-23,61,Not Eligible,200,Not Applied,Eligible,No
+1104,Rohan Joshi,student104@college.example,80000,27136,52864,2026-05-25,50,Not Eligible,120,Allotted,Placed,Yes
+1105,Kabir Sahu,student105@college.example,100000,14936,85064,2026-06-14,76,Eligible,200,Not Applied,Not Eligible,Yes
+1106,Vikram Rao,student106@college.example,90000,38168,51832,2026-05-14,52,Not Eligible,500,Waiting,Eligible,No
+1107,Vikram Joshi,student107@college.example,90000,72791,17209,2026-02-28,69,Not Eligible,200,Allotted,Eligible,Yes
+1108,Dev Gill,student108@college.example,100000,88603,11397,2026-07-20,57,Not Eligible,120,Not Applied,Not Eligible,Yes
+1109,Samir Reddy,student109@college.example,100000,61437,38563,2026-07-12,98,Eligible,0,Waiting,Not Eligible,No
+1110,Riya Rao,student110@college.example,100000,6313,93687,2026-01-20,73,Not Eligible,0,Not Applied,Not Eligible,Yes
+1111,Kunal Joshi,student111@college.example,80000,61591,18409,2026-05-01,66,Not Eligible,0,Allotted,Eligible,Yes
+1112,Anaya Rao,student112@college.example,90000,90000,0,2026-02-22,95,Eligible,200,Not Applied,Placed,Yes
+1113,Nisha Nair,student113@college.example,100000,100000,0,2026-02-04,76,Eligible,0,Not Applied,Placed,No
+1114,Aarav Joshi,student114@college.example,80000,80000,0,2026-07-12,85,Eligible,200,Not Applied,Not Eligible,Yes
+1115,Isha Gill,student115@college.example,80000,24604,55396,2026-01-03,67,Not Eligible,120,Not Applied,Not Eligible,No
+1116,Tara Nair,student116@college.example,120000,24258,95742,2026-03-14,50,Not Eligible,0,Waiting,Placed,No
+1117,Tara Patel,student117@college.example,90000,25870,64130,2026-02-07,98,Eligible,120,Waiting,Eligible,No
+1118,Anaya Khan,student118@college.example,120000,117389,2611,2026-05-18,50,Not Eligible,0,Allotted,Not Eligible,No
+1119,Kabir Iyer,student119@college.example,80000,78696,1304,2026-08-18,57,Not Eligible,50,Allotted,Eligible,Yes
+1120,Vikram Sen,student120@college.example,90000,20687,69313,2026-06-07,74,Not Eligible,0,Allotted,Not Eligible,No
+1121,Tara Das,student121@college.example,80000,22733,57267,2026-09-12,89,Eligible,0,Not Applied,Not Eligible,No
+1122,Samir Gill,student122@college.example,80000,24903,55097,2026-02-07,67,Not Eligible,50,Allotted,Not Eligible,No
+1123,Rohan Das,student123@college.example,80000,42217,37783,2026-02-10,69,Not Eligible,120,Allotted,Eligible,Yes
+1124,Arjun Patel,student124@college.example,80000,80000,0,2026-06-04,70,Not Eligible,50,Waiting,Placed,No
+1125,Diya Bose,student125@college.example,100000,85681,14319,2026-08-22,64,Not Eligible,120,Not Applied,Not Eligible,Yes
+1126,Vikram Bose,student126@college.example,100000,31457,68543,2026-07-18,84,Eligible,0,Not Applied,Placed,Yes
+1127,Diya Sen,student127@college.example,120000,94415,25585,2026-03-28,53,Not Eligible,500,Waiting,Not Eligible,Yes
+1128,Nisha Paul,student128@college.example,100000,39631,60369,2026-04-21,57,Not Eligible,0,Waiting,Eligible,No
+1129,Pooja Bose,student129@college.example,80000,80000,0,2026-03-13,97,Eligible,500,Allotted,Eligible,No
+1130,Riya Paul,student130@college.example,90000,61465,28535,2026-09-14,68,Not Eligible,0,Allotted,Not Eligible,No
+1131,Pooja Sahu,student131@college.example,100000,84682,15318,2026-06-23,84,Eligible,0,Not Applied,Placed,No
+1132,Kabir Rao,student132@college.example,80000,40125,39875,2026-03-08,61,Not Eligible,500,Allotted,Not Eligible,No
+1133,Tara Khan,student133@college.example,120000,10625,109375,2026-01-09,67,Not Eligible,120,Waiting,Placed,Yes
+1134,Dev Paul,student134@college.example,120000,71989,48011,2026-02-04,77,Eligible,500,Not Applied,Not Eligible,Yes
+1135,Dev Reddy,student135@college.example,80000,21974,58026,2026-04-09,65,Not Eligible,200,Not Applied,Not Eligible,Yes
+1136,Pooja Sahu,student136@college.example,100000,79153,20847,2026-08-17,67,Not Eligible,500,Not Applied,Eligible,Yes
+1137,Isha Gill,student137@college.example,100000,57119,42881,2026-02-20,50,Not Eligible,50,Waiting,Placed,Yes
+1138,Diya Reddy,student138@college.example,80000,80000,0,2026-03-01,51,Not Eligible,0,Waiting,Eligible,Yes
+1139,Rohan Sen,student139@college.example,80000,11668,68332,2026-04-08,62,Not Eligible,0,Waiting,Not Eligible,Yes
+1140,Pooja Rao,student140@college.example,90000,90000,0,2026-09-23,83,Eligible,0,Waiting,Placed,No
+1141,Nisha Bose,student141@college.example,80000,45059,34941,2026-02-03,75,Eligible,0,Allotted,Eligible,Yes
+1142,Aarav Mehta,student142@college.example,90000,11525,78475,2026-01-01,69,Not Eligible,50,Allotted,Not Eligible,Yes
+1143,Pooja Nair,student143@college.example,120000,119790,210,2026-06-12,77,Eligible,0,Not Applied,Eligible,Yes
+1144,Samir Das,student144@college.example,80000,23127,56873,2026-09-23,76,Eligible,0,Allotted,Placed,No
+1145,Pooja Roy,student145@college.example,120000,120000,0,2026-03-07,71,Not Eligible,200,Not Applied,Eligible,Yes
+1146,Meera Paul,student146@college.example,90000,21895,68105,2026-02-12,81,Eligible,200,Allotted,Eligible,Yes
+1147,Kunal Sen,student147@college.example,100000,8034,91966,2026-06-11,92,Eligible,50,Not Applied,Not Eligible,Yes
+1148,Meera Gill,student148@college.example,120000,35121,84879,2026-08-14,71,Not Eligible,200,Allotted,Not Eligible,No
+1149,Vikram Nair,student149@college.example,90000,16940,73060,2026-08-22,58,Not Eligible,500,Not Applied,Eligible,No
+1150,Rohan Roy,student150@college.example,100000,58307,41693,2026-01-22,75,Eligible,200,Allotted,Eligible,Yes
+1151,Aarav Joshi,student151@college.example,100000,100000,0,2026-03-13,59,Not Eligible,0,Not Applied,Eligible,No
+1152,Kunal Das,student152@college.example,80000,52817,27183,2026-02-18,52,Not Eligible,200,Not Applied,Placed,No
+1153,Samir Das,student153@college.example,80000,46000,34000,2026-02-08,57,Not Eligible,0,Not Applied,Placed,Yes
+1154,Anaya Paul,student154@college.example,100000,55344,44656,2026-04-21,87,Eligible,120,Not Applied,Eligible,No
+1155,Rohan Nair,student155@college.example,120000,89274,30726,2026-07-21,82,Eligible,0,Allotted,Eligible,Yes
+1156,Aarav Roy,student156@college.example,100000,64772,35228,2026-03-07,52,Not Eligible,200,Waiting,Placed,No
+1157,Pooja Joshi,student157@college.example,100000,34026,65974,2026-07-28,58,Not Eligible,50,Waiting,Eligible,Yes
+1158,Diya Das,student158@college.example,90000,52437,37563,2026-07-07,57,Not Eligible,500,Waiting,Eligible,No
+1159,Vikram Iyer,student159@college.example,80000,21243,58757,2026-04-21,60,Not Eligible,50,Allotted,Not Eligible,No
+1160,Riya Patel,student160@college.example,100000,100000,0,2026-02-11,85,Eligible,50,Allotted,Eligible,No
+1161,Aarav Singh,student161@college.example,80000,80000,0,2026-03-12,90,Eligible,0,Allotted,Eligible,No
+1162,Meera Khan,student162@college.example,90000,90000,0,2026-05-18,95,Eligible,0,Not Applied,Placed,No
+1163,Meera Patel,student163@college.example,80000,32689,47311,2026-09-05,68,Not Eligible,0,Not Applied,Not Eligible,Yes
+1164,Meera Singh,student164@college.example,90000,22311,67689,2026-03-06,96,Eligible,0,Not Applied,Placed,No
+1165,Pooja Gill,student165@college.example,90000,74772,15228,2026-01-10,79,Eligible,500,Allotted,Not Eligible,No
+1166,Dev Joshi,student166@college.example,90000,55784,34216,2026-03-09,83,Eligible,0,Waiting,Not Eligible,No
+1167,Pooja Joshi,student167@college.example,80000,25528,54472,2026-05-24,89,Eligible,500,Waiting,Not Eligible,No
+1168,Nisha Iyer,student168@college.example,80000,66214,13786,2026-07-24,55,Not Eligible,0,Not Applied,Not Eligible,No
+1169,Samir Patel,student169@college.example,80000,56653,23347,2026-07-02,73,Not Eligible,50,Waiting,Not Eligible,Yes
+1170,Isha Gill,student170@college.example,90000,66028,23972,2026-09-28,93,Eligible,120,Waiting,Eligible,Yes
+1171,Tara Das,student171@college.example,120000,42529,77471,2026-04-15,75,Eligible,0,Allotted,Not Eligible,No
+1172,Kunal Patel,student172@college.example,90000,21708,68292,2026-08-11,76,Eligible,120,Not Applied,Placed,No
+1173,Tara Das,student173@college.example,100000,100000,0,2026-08-18,96,Eligible,200,Allotted,Eligible,Yes
+1174,Diya Rao,student174@college.example,120000,120000,0,2026-07-19,61,Not Eligible,50,Allotted,Placed,No
+1175,Pooja Paul,student175@college.example,80000,80000,0,2026-01-01,51,Not Eligible,0,Not Applied,Eligible,Yes
+1176,Riya Singh,student176@college.example,80000,7213,72787,2026-09-09,55,Not Eligible,50,Allotted,Not Eligible,Yes
+1177,Vikram Mehta,student177@college.example,80000,25089,54911,2026-02-28,67,Not Eligible,120,Waiting,Not Eligible,No
+1178,Arjun Nair,student178@college.example,120000,26706,93294,2026-07-23,90,Eligible,120,Waiting,Not Eligible,Yes
+1179,Tara Joshi,student179@college.example,80000,53804,26196,2026-08-21,63,Not Eligible,200,Not Applied,Not Eligible,No
+1180,Diya Mehta,student180@college.example,90000,27579,62421,2026-04-06,54,Not Eligible,0,Allotted,Placed,No
+1181,Isha Rao,student181@college.example,120000,82362,37638,2026-02-08,60,Not Eligible,200,Allotted,Eligible,Yes
+1182,Anaya Patel,student182@college.example,100000,69073,30927,2026-03-21,55,Not Eligible,500,Not Applied,Not Eligible,Yes
+1183,Isha Reddy,student183@college.example,90000,90000,0,2026-07-11,68,Not Eligible,120,Not Applied,Placed,Yes
+1184,Kunal Mehta,student184@college.example,120000,120000,0,2026-05-11,94,Eligible,0,Waiting,Eligible,No
+1185,Tara Bose,student185@college.example,100000,14269,85731,2026-05-14,54,Not Eligible,0,Not Applied,Not Eligible,No
+1186,Samir Sahu,student186@college.example,100000,11028,88972,2026-09-11,51,Not Eligible,0,Waiting,Placed,Yes
+1187,Kabir Bose,student187@college.example,80000,80000,0,2026-07-02,65,Not Eligible,50,Not Applied,Eligible,Yes
+1188,Dev Paul,student188@college.example,120000,14393,105607,2026-02-01,88,Eligible,0,Allotted,Eligible,No
+1189,Kabir Bose,student189@college.example,100000,45448,54552,2026-02-12,74,Not Eligible,120,Waiting,Placed,Yes
+1190,Isha Bose,student190@college.example,90000,11511,78489,2026-05-19,92,Eligible,500,Allotted,Placed,Yes
+1191,Diya Joshi,student191@college.example,80000,71065,8935,2026-06-08,89,Eligible,0,Waiting,Eligible,Yes
+1192,Kunal Rao,student192@college.example,120000,33245,86755,2026-06-28,91,Eligible,0,Waiting,Placed,No
+1193,Tara Sahu,student193@college.example,100000,100000,0,2026-09-01,79,Eligible,50,Not Applied,Not Eligible,Yes
+1194,Riya Singh,student194@college.example,120000,73410,46590,2026-06-06,72,Not Eligible,200,Waiting,Not Eligible,No
+1195,Arjun Sahu,student195@college.example,80000,60249,19751,2026-01-21,95,Eligible,50,Waiting,Eligible,Yes
+1196,Riya Joshi,student196@college.example,100000,52405,47595,2026-03-14,51,Not Eligible,500,Waiting,Placed,Yes
+1197,Samir Khan,student197@college.example,100000,37263,62737,2026-05-08,54,Not Eligible,500,Allotted,Not Eligible,No
+1198,Kunal Khan,student198@college.example,120000,55578,64422,2026-09-01,62,Not Eligible,50,Not Applied,Placed,No
+1199,Vikram Das,student199@college.example,80000,13852,66148,2026-07-20,64,Not Eligible,500,Waiting,Not Eligible,Yes
+1200,Anaya Sahu,student200@college.example,80000,29695,50305,2026-07-25,87,Eligible,0,Not Applied,Eligible,No
+1201,Pooja Singh,student201@college.example,100000,74660,25340,2026-05-23,57,Not Eligible,120,Waiting,Not Eligible,Yes
+1202,Vikram Reddy,student202@college.example,90000,6667,83333,2026-03-22,61,Not Eligible,50,Not Applied,Eligible,Yes
+1203,Samir Khan,student203@college.example,100000,66060,33940,2026-08-13,98,Eligible,200,Not Applied,Not Eligible,No
+1204,Samir Bose,student204@college.example,120000,20736,99264,2026-06-16,81,Eligible,50,Waiting,Not Eligible,Yes
+1205,Arjun Paul,student205@college.example,100000,43210,56790,2026-08-02,91,Eligible,200,Not Applied,Placed,No
+1206,Isha Sahu,student206@college.example,100000,100000,0,2026-05-17,75,Eligible,120,Allotted,Not Eligible,No
+1207,Vikram Das,student207@college.example,100000,31118,68882,2026-04-05,76,Eligible,0,Allotted,Placed,Yes
+1208,Diya Mehta,student208@college.example,120000,120000,0,2026-06-15,58,Not Eligible,50,Allotted,Not Eligible,Yes
+1209,Dev Joshi,student209@college.example,120000,66202,53798,2026-06-16,82,Eligible,200,Allotted,Eligible,Yes
+1210,Arjun Mehta,student210@college.example,120000,80492,39508,2026-03-15,61,Not Eligible,0,Waiting,Not Eligible,No
+1211,Dev Nair,student211@college.example,80000,41035,38965,2026-02-11,63,Not Eligible,200,Allotted,Not Eligible,No
+1212,Tara Sen,student212@college.example,90000,67987,22013,2026-02-10,99,Eligible,120,Allotted,Eligible,Yes
+1213,Vikram Bose,student213@college.example,80000,80000,0,2026-03-25,98,Eligible,200,Waiting,Not Eligible,Yes
+1214,Vikram Sahu,student214@college.example,90000,90000,0,2026-01-10,78,Eligible,0,Allotted,Placed,No
+1215,Tara Mehta,student215@college.example,100000,100000,0,2026-02-10,60,Not Eligible,0,Allotted,Not Eligible,Yes
+1216,Tara Reddy,student216@college.example,90000,18270,71730,2026-08-10,90,Eligible,50,Allotted,Not Eligible,No
+1217,Pooja Khan,student217@college.example,120000,120000,0,2026-03-12,91,Eligible,500,Allotted,Eligible,No
+1218,Kunal Roy,student218@college.example,90000,14091,75909,2026-07-27,55,Not Eligible,200,Waiting,Placed,Yes
+1219,Isha Sen,student219@college.example,100000,85237,14763,2026-02-02,53,Not Eligible,500,Waiting,Eligible,No
+1220,Aarav Reddy,student220@college.example,100000,44951,55049,2026-06-03,77,Eligible,500,Not Applied,Eligible,Yes
+1221,Kabir Joshi,student221@college.example,80000,9736,70264,2026-07-11,78,Eligible,50,Waiting,Not Eligible,Yes
+1222,Nisha Das,student222@college.example,90000,40049,49951,2026-03-05,83,Eligible,120,Not Applied,Not Eligible,No
+1223,Nisha Iyer,student223@college.example,80000,73438,6562,2026-09-26,60,Not Eligible,50,Allotted,Eligible,No
+1224,Rohan Singh,student224@college.example,80000,19988,60012,2026-08-12,89,Eligible,50,Allotted,Not Eligible,No
+1225,Vikram Joshi,student225@college.example,90000,42143,47857,2026-06-03,81,Eligible,200,Not Applied,Not Eligible,No
+1226,Kabir Rao,student226@college.example,90000,26736,63264,2026-01-25,88,Eligible,500,Allotted,Placed,No
+1227,Arjun Patel,student227@college.example,80000,77840,2160,2026-04-15,78,Eligible,50,Allotted,Not Eligible,Yes
+1228,Dev Nair,student228@college.example,100000,58353,41647,2026-09-07,53,Not Eligible,500,Not Applied,Not Eligible,No
+1229,Isha Reddy,student229@college.example,80000,80000,0,2026-08-11,65,Not Eligible,500,Allotted,Not Eligible,Yes
+1230,Aarav Das,student230@college.example,120000,120000,0,2026-09-13,82,Eligible,0,Waiting,Not Eligible,Yes
+1231,Isha Sen,student231@college.example,90000,41403,48597,2026-05-08,70,Not Eligible,120,Not Applied,Placed,Yes
+1232,Meera Sen,student232@college.example,100000,11009,88991,2026-03-13,68,Not Eligible,0,Waiting,Placed,Yes
+1233,Rohan Khan,student233@college.example,90000,18429,71571,2026-07-21,70,Not Eligible,50,Waiting,Not Eligible,No
+1234,Aarav Bose,student234@college.example,100000,25203,74797,2026-09-22,76,Eligible,500,Allotted,Placed,No
+1235,Aarav Rao,student235@college.example,90000,25662,64338,2026-08-02,87,Eligible,200,Allotted,Eligible,Yes
+1236,Diya Nair,student236@college.example,120000,8751,111249,2026-07-20,74,Not Eligible,120,Waiting,Not Eligible,No
+1237,Nisha Sen,student237@college.example,100000,82942,17058,2026-07-17,78,Eligible,200,Not Applied,Eligible,No
+1238,Arjun Joshi,student238@college.example,120000,97200,22800,2026-03-07,53,Not Eligible,120,Waiting,Placed,No
+1239,Nisha Rao,student239@college.example,120000,120000,0,2026-06-09,77,Eligible,500,Waiting,Not Eligible,Yes
+1240,Arjun Mehta,student240@college.example,100000,69557,30443,2026-04-15,80,Eligible,50,Not Applied,Eligible,No
+1241,Tara Sahu,student241@college.example,120000,29787,90213,2026-07-04,50,Not Eligible,200,Allotted,Eligible,Yes
+1242,Isha Das,student242@college.example,90000,90000,0,2026-06-10,84,Eligible,0,Not Applied,Placed,No
+1243,Riya Sen,student243@college.example,80000,28655,51345,2026-01-15,56,Not Eligible,200,Not Applied,Not Eligible,No
+1244,Kabir Rao,student244@college.example,90000,89621,379,2026-04-14,97,Eligible,120,Waiting,Eligible,Yes
+1245,Dev Paul,student245@college.example,120000,54011,65989,2026-06-04,72,Not Eligible,120,Waiting,Not Eligible,Yes
+1246,Rohan Das,student246@college.example,120000,11784,108216,2026-03-13,55,Not Eligible,120,Allotted,Not Eligible,No
+1247,Riya Sen,student247@college.example,90000,60947,29053,2026-02-13,75,Eligible,200,Not Applied,Not Eligible,Yes
+1248,Meera Sahu,student248@college.example,80000,76575,3425,2026-01-20,86,Eligible,200,Allotted,Placed,No
+1249,Rohan Joshi,student249@college.example,120000,54192,65808,2026-06-24,60,Not Eligible,500,Not Applied,Eligible,Yes
+1250,Aarav Sen,student250@college.example,100000,77240,22760,2026-09-06,69,Not Eligible,120,Not Applied,Not Eligible,No
+1251,Tara Patel,student251@college.example,80000,69940,10060,2026-03-12,66,Not Eligible,0,Allotted,Placed,No
+1252,Riya Reddy,student252@college.example,80000,37090,42910,2026-04-12,84,Eligible,0,Not Applied,Placed,Yes
+1253,Riya Khan,student253@college.example,100000,74223,25777,2026-04-16,78,Eligible,50,Allotted,Not Eligible,No
+1254,Isha Joshi,student254@college.example,80000,22638,57362,2026-03-04,74,Not Eligible,500,Waiting,Placed,Yes
+1255,Pooja Joshi,student255@college.example,120000,71224,48776,2026-06-24,96,Eligible,50,Not Applied,Placed,Yes
+1256,Isha Reddy,student256@college.example,100000,21729,78271,2026-01-21,58,Not Eligible,50,Allotted,Not Eligible,Yes
+1257,Arjun Joshi,student257@college.example,120000,10732,109268,2026-04-18,67,Not Eligible,0,Waiting,Eligible,Yes
+1258,Dev Gill,student258@college.example,120000,30218,89782,2026-09-04,88,Eligible,500,Waiting,Eligible,Yes
+1259,Nisha Reddy,student259@college.example,80000,19783,60217,2026-03-10,53,Not Eligible,120,Not Applied,Not Eligible,No
+1260,Diya Roy,student260@college.example,90000,90000,0,2026-08-27,72,Not Eligible,500,Not Applied,Not Eligible,No
+1261,Kabir Das,student261@college.example,120000,74804,45196,2026-02-01,80,Eligible,200,Allotted,Eligible,Yes
+1262,Arjun Das,student262@college.example,90000,90000,0,2026-07-12,89,Eligible,50,Waiting,Not Eligible,Yes
+1263,Riya Roy,student263@college.example,90000,70118,19882,2026-09-23,99,Eligible,120,Not Applied,Eligible,Yes
+1264,Kabir Gill,student264@college.example,100000,37567,62433,2026-02-17,62,Not Eligible,200,Allotted,Not Eligible,No
+1265,Aarav Das,student265@college.example,90000,90000,0,2026-02-06,75,Eligible,0,Allotted,Placed,Yes
+1266,Rohan Patel,student266@college.example,120000,61127,58873,2026-06-11,57,Not Eligible,200,Not Applied,Eligible,Yes
+1267,Diya Khan,student267@college.example,90000,7784,82216,2026-05-14,81,Eligible,50,Waiting,Not Eligible,Yes
+1268,Rohan Sahu,student268@college.example,90000,60765,29235,2026-02-07,72,Not Eligible,500,Not Applied,Placed,Yes
+1269,Isha Das,student269@college.example,80000,55182,24818,2026-04-06,92,Eligible,50,Not Applied,Placed,Yes
+1270,Arjun Mehta,student270@college.example,90000,54152,35848,2026-03-18,97,Eligible,50,Allotted,Eligible,Yes
+1271,Tara Joshi,student271@college.example,90000,84911,5089,2026-03-04,61,Not Eligible,50,Allotted,Eligible,Yes
+1272,Meera Patel,student272@college.example,100000,66870,33130,2026-09-27,59,Not Eligible,0,Not Applied,Not Eligible,No
+1273,Dev Mehta,student273@college.example,120000,120000,0,2026-01-20,89,Eligible,50,Waiting,Eligible,Yes
+1274,Pooja Singh,student274@college.example,80000,19775,60225,2026-09-21,76,Eligible,50,Waiting,Eligible,Yes
+1275,Meera Paul,student275@college.example,100000,65431,34569,2026-02-03,61,Not Eligible,0,Not Applied,Eligible,Yes
+1276,Anaya Sahu,student276@college.example,120000,42191,77809,2026-02-20,72,Not Eligible,50,Waiting,Eligible,Yes
+1277,Nisha Joshi,student277@college.example,100000,86027,13973,2026-04-21,84,Eligible,200,Waiting,Placed,Yes
+1278,Kabir Sahu,student278@college.example,80000,69106,10894,2026-08-18,51,Not Eligible,50,Not Applied,Placed,Yes
+1279,Tara Khan,student279@college.example,80000,43345,36655,2026-09-01,51,Not Eligible,50,Not Applied,Eligible,No
+1280,Kunal Reddy,student280@college.example,80000,80000,0,2026-03-02,56,Not Eligible,0,Allotted,Placed,No
+1281,Arjun Joshi,student281@college.example,120000,25289,94711,2026-01-25,50,Not Eligible,120,Waiting,Not Eligible,Yes
+1282,Pooja Rao,student282@college.example,100000,100000,0,2026-01-11,87,Eligible,0,Allotted,Not Eligible,No
+1283,Diya Das,student283@college.example,120000,120000,0,2026-02-04,93,Eligible,0,Not Applied,Not Eligible,No
+1284,Aarav Nair,student284@college.example,90000,90000,0,2026-06-23,50,Not Eligible,0,Waiting,Placed,Yes
+1285,Pooja Nair,student285@college.example,80000,80000,0,2026-08-06,58,Not Eligible,0,Waiting,Placed,No
+1286,Anaya Singh,student286@college.example,100000,12370,87630,2026-04-21,67,Not Eligible,0,Allotted,Eligible,Yes
+1287,Rohan Paul,student287@college.example,80000,80000,0,2026-05-24,91,Eligible,50,Allotted,Placed,Yes
+1288,Kunal Das,student288@college.example,120000,87912,32088,2026-07-28,63,Not Eligible,120,Allotted,Eligible,Yes
+1289,Anaya Paul,student289@college.example,100000,54762,45238,2026-08-19,90,Eligible,200,Waiting,Placed,Yes
+1290,Nisha Singh,student290@college.example,120000,60463,59537,2026-02-24,68,Not Eligible,0,Waiting,Not Eligible,Yes
+1291,Diya Das,student291@college.example,100000,47430,52570,2026-01-27,73,Not Eligible,200,Allotted,Eligible,Yes
+1292,Dev Singh,student292@college.example,100000,80380,19620,2026-08-11,64,Not Eligible,0,Waiting,Not Eligible,No
+1293,Aarav Bose,student293@college.example,90000,40505,49495,2026-02-10,67,Not Eligible,500,Allotted,Placed,Yes
+1294,Kabir Das,student294@college.example,100000,40637,59363,2026-04-24,94,Eligible,50,Not Applied,Eligible,No
+1295,Aarav Reddy,student295@college.example,100000,100000,0,2026-07-21,59,Not Eligible,500,Not Applied,Eligible,Yes
+1296,Tara Paul,student296@college.example,120000,42654,77346,2026-03-22,73,Not Eligible,120,Not Applied,Not Eligible,No
+1297,Anaya Nair,student297@college.example,90000,90000,0,2026-07-26,53,Not Eligible,500,Allotted,Not Eligible,No
+1298,Rohan Paul,student298@college.example,120000,5862,114138,2026-06-03,71,Not Eligible,500,Waiting,Eligible,Yes
+1299,Kunal Bose,student299@college.example,90000,60872,29128,2026-04-17,86,Eligible,120,Waiting,Placed,Yes
+1300,Dev Mehta,student300@college.example,90000,60623,29377,2026-05-28,83,Eligible,0,Waiting,Not Eligible,No
+1301,Arjun Sahu,student301@college.example,120000,120000,0,2026-07-28,93,Eligible,500,Allotted,Eligible,Yes
+1302,Kunal Khan,student302@college.example,120000,100698,19302,2026-04-04,94,Eligible,120,Not Applied,Not Eligible,No
+1303,Vikram Nair,student303@college.example,80000,39437,40563,2026-09-17,60,Not Eligible,50,Waiting,Placed,No
+1304,Rohan Reddy,student304@college.example,100000,93390,6610,2026-04-20,97,Eligible,50,Not Applied,Placed,Yes
+1305,Arjun Nair,student305@college.example,90000,90000,0,2026-01-20,74,Not Eligible,50,Allotted,Placed,Yes
+1306,Rohan Rao,student306@college.example,120000,6484,113516,2026-08-28,95,Eligible,50,Allotted,Eligible,No
+1307,Riya Nair,student307@college.example,90000,90000,0,2026-04-09,66,Not Eligible,0,Not Applied,Placed,No
+1308,Riya Singh,student308@college.example,120000,38566,81434,2026-01-12,99,Eligible,50,Waiting,Placed,No
+1309,Nisha Gill,student309@college.example,120000,23869,96131,2026-02-14,58,Not Eligible,500,Allotted,Not Eligible,No
+1310,Dev Patel,student310@college.example,120000,100496,19504,2026-08-25,87,Eligible,0,Allotted,Not Eligible,Yes
+1311,Kunal Iyer,student311@college.example,100000,37525,62475,2026-07-24,74,Not Eligible,500,Waiting,Placed,Yes
+1312,Nisha Bose,student312@college.example,80000,20456,59544,2026-07-10,79,Eligible,200,Waiting,Eligible,No
+1313,Kabir Singh,student313@college.example,80000,77199,2801,2026-01-14,96,Eligible,500,Waiting,Eligible,No
+1314,Aarav Reddy,student314@college.example,80000,18711,61289,2026-03-27,51,Not Eligible,50,Not Applied,Eligible,Yes
+1315,Rohan Iyer,student315@college.example,120000,21018,98982,2026-01-21,66,Not Eligible,200,Allotted,Not Eligible,Yes
+1316,Dev Sen,student316@college.example,80000,45604,34396,2026-05-10,53,Not Eligible,50,Not Applied,Placed,No
+1317,Kunal Sahu,student317@college.example,80000,15356,64644,2026-07-15,87,Eligible,200,Allotted,Eligible,No
+1318,Meera Sahu,student318@college.example,100000,95664,4336,2026-06-08,96,Eligible,0,Allotted,Not Eligible,No
+1319,Kabir Nair,student319@college.example,100000,100000,0,2026-08-21,61,Not Eligible,50,Allotted,Not Eligible,No
+1320,Aarav Joshi,student320@college.example,100000,81030,18970,2026-03-22,59,Not Eligible,0,Waiting,Not Eligible,No
+1321,Rohan Reddy,student321@college.example,80000,80000,0,2026-02-22,57,Not Eligible,50,Waiting,Placed,No
+1322,Isha Gill,student322@college.example,100000,39042,60958,2026-08-04,53,Not Eligible,200,Not Applied,Not Eligible,No
+1323,Riya Patel,student323@college.example,80000,72924,7076,2026-04-02,73,Not Eligible,120,Waiting,Placed,Yes
+1324,Aarav Bose,student324@college.example,120000,17072,102928,2026-05-14,52,Not Eligible,50,Not Applied,Placed,No
+1325,Kunal Khan,student325@college.example,100000,45168,54832,2026-06-16,93,Eligible,0,Waiting,Placed,Yes
+1326,Dev Mehta,student326@college.example,90000,90000,0,2026-09-04,83,Eligible,0,Not Applied,Not Eligible,Yes
+1327,Kunal Patel,student327@college.example,100000,90275,9725,2026-05-02,89,Eligible,500,Not Applied,Eligible,No
+1328,Vikram Khan,student328@college.example,120000,95058,24942,2026-06-25,61,Not Eligible,120,Waiting,Eligible,Yes
+1329,Diya Paul,student329@college.example,90000,90000,0,2026-09-08,81,Eligible,50,Allotted,Placed,Yes
+1330,Kabir Singh,student330@college.example,90000,27762,62238,2026-08-06,81,Eligible,50,Allotted,Placed,Yes
+1331,Riya Sen,student331@college.example,120000,88815,31185,2026-01-08,90,Eligible,500,Waiting,Not Eligible,Yes
+1332,Dev Reddy,student332@college.example,120000,120000,0,2026-05-01,81,Eligible,200,Allotted,Placed,No
+1333,Rohan Iyer,student333@college.example,80000,27860,52140,2026-02-04,86,Eligible,0,Allotted,Not Eligible,Yes
+1334,Vikram Sen,student334@college.example,80000,51640,28360,2026-02-19,81,Eligible,120,Not Applied,Not Eligible,Yes
+1335,Aarav Mehta,student335@college.example,80000,77084,2916,2026-05-22,72,Not Eligible,0,Allotted,Eligible,No
+1336,Samir Iyer,student336@college.example,80000,44651,35349,2026-06-20,54,Not Eligible,0,Not Applied,Placed,No
+1337,Rohan Rao,student337@college.example,120000,27186,92814,2026-08-19,54,Not Eligible,0,Waiting,Eligible,No
+1338,Pooja Sahu,student338@college.example,80000,80000,0,2026-05-14,81,Eligible,50,Allotted,Eligible,Yes
+1339,Diya Khan,student339@college.example,90000,69181,20819,2026-08-08,89,Eligible,120,Allotted,Eligible,No
+1340,Vikram Paul,student340@college.example,80000,49754,30246,2026-01-24,70,Not Eligible,200,Allotted,Placed,Yes
+1341,Arjun Roy,student341@college.example,90000,89609,391,2026-05-11,60,Not Eligible,120,Waiting,Eligible,No
+1342,Rohan Reddy,student342@college.example,100000,39423,60577,2026-04-04,69,Not Eligible,0,Allotted,Eligible,No
+1343,Arjun Roy,student343@college.example,80000,80000,0,2026-02-25,67,Not Eligible,50,Waiting,Not Eligible,No
+1344,Arjun Singh,student344@college.example,100000,100000,0,2026-04-21,91,Eligible,500,Not Applied,Eligible,Yes
+1345,Anaya Das,student345@college.example,120000,108872,11128,2026-02-06,82,Eligible,0,Not Applied,Eligible,Yes
+1346,Diya Rao,student346@college.example,90000,42524,47476,2026-04-01,87,Eligible,50,Waiting,Placed,No
+1347,Arjun Reddy,student347@college.example,90000,10177,79823,2026-01-25,98,Eligible,200,Waiting,Not Eligible,No
+1348,Tara Bose,student348@college.example,120000,107238,12762,2026-05-08,84,Eligible,0,Not Applied,Placed,Yes
+1349,Riya Joshi,student349@college.example,80000,45644,34356,2026-05-03,56,Not Eligible,500,Allotted,Eligible,Yes
+1350,Kunal Sahu,student350@college.example,120000,88911,31089,2026-07-02,65,Not Eligible,50,Not Applied,Placed,No
+1351,Diya Sahu,student351@college.example,80000,77483,2517,2026-02-20,66,Not Eligible,50,Waiting,Eligible,No
+1352,Kabir Sen,student352@college.example,100000,59648,40352,2026-04-12,82,Eligible,0,Allotted,Not Eligible,Yes
+1353,Meera Reddy,student353@college.example,120000,80551,39449,2026-01-21,57,Not Eligible,120,Allotted,Eligible,Yes
+1354,Vikram Bose,student354@college.example,90000,13391,76609,2026-05-20,56,Not Eligible,50,Waiting,Placed,No
+1355,Samir Mehta,student355@college.example,80000,61993,18007,2026-04-01,68,Not Eligible,200,Waiting,Placed,No
+1356,Tara Sahu,student356@college.example,90000,90000,0,2026-05-13,94,Eligible,50,Not Applied,Eligible,No
+1357,Rohan Patel,student357@college.example,80000,6085,73915,2026-02-07,74,Not Eligible,200,Not Applied,Eligible,No
+1358,Rohan Bose,student358@college.example,80000,80000,0,2026-01-03,65,Not Eligible,500,Waiting,Placed,Yes
+1359,Nisha Mehta,student359@college.example,90000,55315,34685,2026-07-18,91,Eligible,120,Not Applied,Not Eligible,No
+1360,Kabir Iyer,student360@college.example,80000,57365,22635,2026-05-06,96,Eligible,0,Waiting,Not Eligible,No
+1361,Pooja Singh,student361@college.example,80000,50942,29058,2026-09-12,70,Not Eligible,50,Waiting,Not Eligible,No
+1362,Vikram Sahu,student362@college.example,120000,105684,14316,2026-09-18,64,Not Eligible,0,Allotted,Eligible,Yes
+1363,Riya Iyer,student363@college.example,90000,14872,75128,2026-06-10,91,Eligible,50,Waiting,Not Eligible,No
+1364,Tara Iyer,student364@college.example,90000,27845,62155,2026-01-08,87,Eligible,0,Waiting,Placed,No
+1365,Anaya Sen,student365@college.example,80000,69923,10077,2026-03-01,65,Not Eligible,120,Allotted,Eligible,Yes
+1366,Aarav Mehta,student366@college.example,90000,27353,62647,2026-01-23,81,Eligible,50,Waiting,Eligible,No
+1367,Anaya Mehta,student367@college.example,120000,15943,104057,2026-07-26,70,Not Eligible,500,Allotted,Not Eligible,No
+1368,Kunal Roy,student368@college.example,90000,9729,80271,2026-02-22,83,Eligible,50,Waiting,Not Eligible,No
+1369,Pooja Joshi,student369@college.example,80000,23305,56695,2026-07-26,90,Eligible,0,Allotted,Eligible,Yes
+1370,Dev Bose,student370@college.example,90000,84808,5192,2026-02-01,99,Eligible,200,Not Applied,Eligible,Yes
+1371,Nisha Reddy,student371@college.example,90000,79923,10077,2026-05-19,66,Not Eligible,0,Waiting,Not Eligible,No
+1372,Isha Sahu,student372@college.example,90000,71063,18937,2026-04-27,62,Not Eligible,120,Allotted,Eligible,No
+1373,Vikram Roy,student373@college.example,120000,90674,29326,2026-05-19,93,Eligible,0,Waiting,Placed,Yes
+1374,Kunal Iyer,student374@college.example,80000,5724,74276,2026-08-22,94,Eligible,120,Allotted,Eligible,No
+1375,Anaya Gill,student375@college.example,90000,44839,45161,2026-05-20,59,Not Eligible,0,Allotted,Not Eligible,No
+1376,Aarav Rao,student376@college.example,100000,59494,40506,2026-04-28,61,Not Eligible,0,Waiting,Not Eligible,No
+1377,Nisha Roy,student377@college.example,90000,12250,77750,2026-06-18,58,Not Eligible,0,Not Applied,Not Eligible,Yes
+1378,Rohan Paul,student378@college.example,100000,74999,25001,2026-05-22,91,Eligible,120,Waiting,Eligible,No
+1379,Pooja Iyer,student379@college.example,90000,75188,14812,2026-04-18,93,Eligible,0,Waiting,Not Eligible,Yes
+1380,Isha Das,student380@college.example,80000,23706,56294,2026-01-22,89,Eligible,0,Not Applied,Placed,No
+1381,Anaya Das,student381@college.example,80000,67906,12094,2026-05-06,83,Eligible,0,Allotted,Eligible,No
+1382,Nisha Singh,student382@college.example,120000,81877,38123,2026-08-03,80,Eligible,0,Allotted,Placed,Yes
+1383,Tara Paul,student383@college.example,120000,120000,0,2026-09-23,71,Not Eligible,0,Waiting,Placed,Yes
+1384,Kabir Rao,student384@college.example,100000,100000,0,2026-03-12,76,Eligible,0,Waiting,Eligible,No
+1385,Pooja Joshi,student385@college.example,120000,6118,113882,2026-09-09,64,Not Eligible,50,Allotted,Placed,Yes
+1386,Kabir Mehta,student386@college.example,80000,70606,9394,2026-05-03,99,Eligible,120,Allotted,Eligible,Yes
+1387,Nisha Singh,student387@college.example,90000,24225,65775,2026-08-20,68,Not Eligible,120,Allotted,Eligible,Yes
+1388,Samir Bose,student388@college.example,100000,34017,65983,2026-06-27,62,Not Eligible,120,Not Applied,Placed,No
+1389,Rohan Sahu,student389@college.example,80000,80000,0,2026-02-07,70,Not Eligible,0,Waiting,Placed,Yes
+1390,Arjun Joshi,student390@college.example,100000,87809,12191,2026-03-10,79,Eligible,0,Waiting,Not Eligible,No
+1391,Anaya Joshi,student391@college.example,90000,28448,61552,2026-01-12,73,Not Eligible,0,Waiting,Eligible,No
+1392,Rohan Joshi,student392@college.example,100000,100000,0,2026-01-28,50,Not Eligible,200,Waiting,Placed,No
+1393,Meera Khan,student393@college.example,80000,70145,9855,2026-04-19,67,Not Eligible,120,Waiting,Eligible,No
+1394,Meera Sen,student394@college.example,80000,46389,33611,2026-02-10,50,Not Eligible,0,Not Applied,Not Eligible,No
+1395,Diya Khan,student395@college.example,100000,92737,7263,2026-05-09,86,Eligible,200,Waiting,Eligible,No
+1396,Riya Sahu,student396@college.example,100000,100000,0,2026-02-14,92,Eligible,200,Allotted,Placed,No
+1397,Riya Joshi,student397@college.example,80000,75151,4849,2026-09-21,65,Not Eligible,500,Not Applied,Eligible,No
+1398,Anaya Joshi,student398@college.example,120000,87215,32785,2026-08-22,89,Eligible,0,Allotted,Not Eligible,No
+1399,Dev Nair,student399@college.example,100000,22357,77643,2026-06-12,66,Not Eligible,120,Waiting,Eligible,No
+1400,Pooja Rao,student400@college.example,120000,28297,91703,2026-06-04,98,Eligible,50,Allotted,Placed,No
+1401,Samir Bose,student401@college.example,100000,28194,71806,2026-04-05,80,Eligible,0,Not Applied,Not Eligible,No
+1402,Nisha Bose,student402@college.example,80000,75789,4211,2026-01-17,99,Eligible,50,Waiting,Eligible,Yes
+1403,Anaya Bose,student403@college.example,120000,98209,21791,2026-04-10,62,Not Eligible,0,Allotted,Eligible,No
+1404,Isha Singh,student404@college.example,100000,86645,13355,2026-03-19,52,Not Eligible,120,Waiting,Placed,No
+1405,Anaya Joshi,student405@college.example,120000,58182,61818,2026-08-23,73,Not Eligible,0,Allotted,Placed,No
+1406,Samir Sen,student406@college.example,120000,22512,97488,2026-01-03,55,Not Eligible,0,Waiting,Eligible,Yes
+1407,Meera Rao,student407@college.example,90000,31097,58903,2026-08-13,70,Not Eligible,200,Waiting,Not Eligible,No
+1408,Aarav Das,student408@college.example,120000,88217,31783,2026-02-17,98,Eligible,50,Allotted,Placed,No
+1409,Kabir Nair,student409@college.example,120000,84585,35415,2026-02-21,85,Eligible,0,Not Applied,Eligible,No
+1410,Nisha Nair,student410@college.example,90000,90000,0,2026-02-07,71,Not Eligible,0,Waiting,Not Eligible,Yes
+1411,Kunal Nair,student411@college.example,120000,53132,66868,2026-01-02,91,Eligible,120,Waiting,Eligible,Yes
+1412,Kabir Roy,student412@college.example,90000,46174,43826,2026-08-25,71,Not Eligible,0,Allotted,Eligible,Yes
+1413,Pooja Das,student413@college.example,90000,48427,41573,2026-09-28,99,Eligible,120,Waiting,Eligible,No
+1414,Pooja Roy,student414@college.example,100000,100000,0,2026-09-05,85,Eligible,200,Waiting,Not Eligible,Yes
+1415,Kabir Singh,student415@college.example,90000,32437,57563,2026-02-20,65,Not Eligible,120,Allotted,Eligible,Yes
+1416,Pooja Gill,student416@college.example,100000,100000,0,2026-06-14,72,Not Eligible,200,Not Applied,Not Eligible,No
+1417,Pooja Rao,student417@college.example,120000,120000,0,2026-09-01,74,Not Eligible,50,Waiting,Not Eligible,No
+1418,Tara Rao,student418@college.example,80000,11175,68825,2026-07-25,62,Not Eligible,500,Allotted,Placed,No
+1419,Meera Sen,student419@college.example,120000,20289,99711,2026-06-01,72,Not Eligible,500,Waiting,Not Eligible,No
+1420,Tara Mehta,student420@college.example,90000,90000,0,2026-07-24,59,Not Eligible,120,Waiting,Not Eligible,No
+1421,Pooja Roy,student421@college.example,90000,77579,12421,2026-09-05,77,Eligible,0,Waiting,Not Eligible,Yes
+1422,Aarav Mehta,student422@college.example,80000,59107,20893,2026-08-05,94,Eligible,50,Not Applied,Not Eligible,Yes
+1423,Samir Reddy,student423@college.example,120000,67111,52889,2026-04-01,65,Not Eligible,50,Allotted,Not Eligible,No
+1424,Isha Singh,student424@college.example,90000,90000,0,2026-07-24,90,Eligible,50,Allotted,Eligible,Yes
+1425,Diya Joshi,student425@college.example,100000,100000,0,2026-04-12,92,Eligible,50,Waiting,Placed,Yes
+1426,Kabir Khan,student426@college.example,90000,90000,0,2026-03-12,50,Not Eligible,0,Allotted,Not Eligible,No
+1427,Aarav Gill,student427@college.example,90000,78511,11489,2026-05-05,58,Not Eligible,0,Allotted,Not Eligible,Yes
+1428,Dev Roy,student428@college.example,120000,110739,9261,2026-04-04,94,Eligible,200,Allotted,Not Eligible,No
+1429,Rohan Das,student429@college.example,80000,70161,9839,2026-07-04,67,Not Eligible,120,Waiting,Not Eligible,No
+1430,Anaya Das,student430@college.example,100000,100000,0,2026-07-04,98,Eligible,120,Not Applied,Not Eligible,No
+1431,Pooja Sen,student431@college.example,80000,80000,0,2026-07-28,70,Not Eligible,0,Not Applied,Placed,Yes
+1432,Meera Singh,student432@college.example,80000,51158,28842,2026-07-05,92,Eligible,500,Not Applied,Not Eligible,No
+1433,Pooja Bose,student433@college.example,100000,34442,65558,2026-03-05,84,Eligible,200,Allotted,Not Eligible,No
+1434,Vikram Singh,student434@college.example,120000,21747,98253,2026-01-13,85,Eligible,0,Allotted,Not Eligible,Yes
+1435,Meera Khan,student435@college.example,100000,39932,60068,2026-02-21,79,Eligible,0,Allotted,Not Eligible,No
+1436,Arjun Bose,student436@college.example,90000,5978,84022,2026-05-27,78,Eligible,0,Allotted,Eligible,Yes
+1437,Arjun Iyer,student437@college.example,80000,77276,2724,2026-03-08,63,Not Eligible,0,Not Applied,Not Eligible,No
+1438,Diya Nair,student438@college.example,80000,41372,38628,2026-09-16,66,Not Eligible,200,Waiting,Placed,No
+1439,Aarav Joshi,student439@college.example,80000,41317,38683,2026-03-23,53,Not Eligible,0,Not Applied,Placed,No
+1440,Diya Paul,student440@college.example,120000,35097,84903,2026-01-25,68,Not Eligible,0,Waiting,Not Eligible,No
+1441,Aarav Das,student441@college.example,90000,66693,23307,2026-06-20,89,Eligible,0,Waiting,Not Eligible,No
+1442,Rohan Reddy,student442@college.example,120000,120000,0,2026-05-25,73,Not Eligible,500,Allotted,Placed,No
+1443,Kabir Iyer,student443@college.example,90000,64508,25492,2026-08-03,66,Not Eligible,0,Allotted,Eligible,Yes
+1444,Meera Nair,student444@college.example,90000,90000,0,2026-07-13,81,Eligible,50,Not Applied,Not Eligible,No
+1445,Tara Patel,student445@college.example,90000,8804,81196,2026-07-01,62,Not Eligible,200,Allotted,Not Eligible,Yes
+1446,Rohan Sen,student446@college.example,90000,90000,0,2026-06-25,97,Eligible,200,Allotted,Not Eligible,No
+1447,Rohan Bose,student447@college.example,90000,86410,3590,2026-07-15,68,Not Eligible,120,Waiting,Placed,No
+1448,Arjun Bose,student448@college.example,90000,49906,40094,2026-02-28,52,Not Eligible,120,Not Applied,Placed,Yes
+1449,Dev Sen,student449@college.example,80000,72419,7581,2026-09-26,87,Eligible,0,Allotted,Not Eligible,No
+1450,Rohan Bose,student450@college.example,120000,120000,0,2026-03-15,61,Not Eligible,500,Allotted,Not Eligible,Yes
+1451,Dev Joshi,student451@college.example,90000,39129,50871,2026-02-10,66,Not Eligible,500,Not Applied,Not Eligible,Yes
+1452,Diya Iyer,student452@college.example,100000,82321,17679,2026-04-01,63,Not Eligible,500,Not Applied,Eligible,Yes
+1453,Kunal Rao,student453@college.example,90000,90000,0,2026-06-15,96,Eligible,200,Waiting,Placed,Yes
+1454,Rohan Mehta,student454@college.example,120000,19654,100346,2026-06-05,57,Not Eligible,0,Waiting,Eligible,No
+1455,Tara Sahu,student455@college.example,100000,88248,11752,2026-02-11,66,Not Eligible,500,Not Applied,Not Eligible,Yes
+1456,Arjun Sen,student456@college.example,100000,86284,13716,2026-06-14,99,Eligible,120,Not Applied,Eligible,Yes
+1457,Pooja Nair,student457@college.example,100000,41619,58381,2026-09-02,51,Not Eligible,0,Allotted,Eligible,Yes
+1458,Diya Joshi,student458@college.example,90000,19474,70526,2026-03-08,68,Not Eligible,500,Not Applied,Placed,No
+1459,Tara Joshi,student459@college.example,80000,56410,23590,2026-08-22,94,Eligible,500,Allotted,Not Eligible,Yes
+1460,Tara Sen,student460@college.example,90000,24972,65028,2026-05-10,79,Eligible,50,Waiting,Placed,No
+1461,Isha Rao,student461@college.example,80000,38358,41642,2026-03-04,75,Eligible,200,Not Applied,Not Eligible,Yes
+1462,Riya Nair,student462@college.example,120000,120000,0,2026-08-05,52,Not Eligible,0,Waiting,Placed,No
+1463,Isha Nair,student463@college.example,100000,65521,34479,2026-02-27,91,Eligible,0,Not Applied,Not Eligible,Yes
+1464,Diya Khan,student464@college.example,90000,86022,3978,2026-03-11,53,Not Eligible,200,Allotted,Not Eligible,No
+1465,Dev Gill,student465@college.example,80000,6218,73782,2026-03-20,82,Eligible,200,Waiting,Placed,No
+1466,Kabir Sen,student466@college.example,80000,29268,50732,2026-05-20,57,Not Eligible,500,Waiting,Placed,Yes
+1467,Tara Gill,student467@college.example,100000,55294,44706,2026-05-21,71,Not Eligible,0,Allotted,Not Eligible,No
+1468,Rohan Bose,student468@college.example,100000,71715,28285,2026-03-10,76,Eligible,50,Waiting,Eligible,Yes
+1469,Anaya Iyer,student469@college.example,80000,70411,9589,2026-02-08,71,Not Eligible,0,Not Applied,Placed,No
+1470,Arjun Nair,student470@college.example,80000,80000,0,2026-07-04,55,Not Eligible,50,Not Applied,Not Eligible,Yes
+1471,Vikram Nair,student471@college.example,90000,79992,10008,2026-04-10,93,Eligible,0,Allotted,Not Eligible,No
+1472,Riya Bose,student472@college.example,80000,16116,63884,2026-09-08,54,Not Eligible,50,Waiting,Eligible,No
+1473,Rohan Reddy,student473@college.example,80000,80000,0,2026-07-27,86,Eligible,500,Waiting,Not Eligible,Yes
+1474,Riya Mehta,student474@college.example,100000,66080,33920,2026-04-12,94,Eligible,50,Not Applied,Placed,Yes
+1475,Anaya Reddy,student475@college.example,100000,89020,10980,2026-06-16,52,Not Eligible,50,Allotted,Placed,Yes
+1476,Pooja Nair,student476@college.example,90000,90000,0,2026-01-09,75,Eligible,500,Allotted,Eligible,Yes
+1477,Samir Sahu,student477@college.example,100000,69288,30712,2026-04-17,57,Not Eligible,50,Not Applied,Not Eligible,Yes
+1478,Diya Sen,student478@college.example,100000,67498,32502,2026-04-22,74,Not Eligible,500,Allotted,Placed,Yes
+1479,Kunal Patel,student479@college.example,80000,21862,58138,2026-06-05,76,Eligible,200,Allotted,Eligible,Yes
+1480,Tara Joshi,student480@college.example,100000,67785,32215,2026-02-21,57,Not Eligible,0,Waiting,Placed,No
+1481,Vikram Mehta,student481@college.example,100000,100000,0,2026-03-28,96,Eligible,200,Allotted,Not Eligible,Yes
+1482,Kabir Roy,student482@college.example,120000,86772,33228,2026-03-06,70,Not Eligible,500,Allotted,Eligible,No
+1483,Aarav Bose,student483@college.example,120000,86128,33872,2026-08-08,87,Eligible,120,Waiting,Not Eligible,Yes
+1484,Pooja Nair,student484@college.example,80000,40028,39972,2026-01-16,94,Eligible,0,Waiting,Eligible,Yes
+1485,Riya Iyer,student485@college.example,80000,7512,72488,2026-02-20,97,Eligible,120,Allotted,Eligible,Yes
+1486,Isha Iyer,student486@college.example,90000,44652,45348,2026-08-11,66,Not Eligible,50,Allotted,Not Eligible,Yes
+1487,Meera Rao,student487@college.example,120000,120000,0,2026-01-26,77,Eligible,500,Allotted,Not Eligible,No
+1488,Diya Gill,student488@college.example,100000,81117,18883,2026-02-02,70,Not Eligible,200,Allotted,Placed,Yes
+1489,Rohan Gill,student489@college.example,120000,120000,0,2026-06-10,59,Not Eligible,0,Not Applied,Not Eligible,Yes
+1490,Arjun Paul,student490@college.example,90000,79261,10739,2026-06-12,92,Eligible,120,Not Applied,Not Eligible,Yes
+1491,Meera Sahu,student491@college.example,120000,86626,33374,2026-04-10,88,Eligible,120,Allotted,Placed,Yes
+1492,Riya Roy,student492@college.example,80000,55345,24655,2026-08-23,62,Not Eligible,120,Allotted,Eligible,Yes
+1493,Kabir Sen,student493@college.example,120000,120000,0,2026-09-04,75,Eligible,120,Waiting,Placed,No
+1494,Aarav Sahu,student494@college.example,120000,120000,0,2026-05-18,78,Eligible,0,Not Applied,Not Eligible,Yes
+1495,Anaya Roy,student495@college.example,90000,21558,68442,2026-07-28,99,Eligible,50,Allotted,Not Eligible,No
+1496,Samir Khan,student496@college.example,100000,100000,0,2026-01-19,99,Eligible,500,Waiting,Placed,Yes
+1497,Vikram Singh,student497@college.example,100000,19746,80254,2026-06-25,94,Eligible,0,Not Applied,Eligible,No
+1498,Vikram Mehta,student498@college.example,120000,13068,106932,2026-04-20,95,Eligible,120,Waiting,Not Eligible,Yes
+1499,Tara Sen,student499@college.example,90000,75605,14395,2026-03-27,65,Not Eligible,0,Allotted,Placed,Yes
+1500,Vikram Das,student500@college.example,120000,120000,0,2026-08-25,81,Eligible,0,Not Applied,Placed,No

@@ -4,7 +4,7 @@
 
 `UiPath Automation Cloud` `BPMN` `Agent Builder` `Action Center` `UiPath Apps` `Gmail` `Google Sheets`
 
-[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [How it works](#how-it-works) · [Key decision](#key-decision-no-agent-holds-everything) · [Results](#results) · [Run it](#run-it)
+[**Watch the demo**](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP) · [How it works](#how-it-works) · [Key decision](#key-decision-no-agent-holds-everything) · [Results](#results) · [In progress](#in-progress) · [Run it](#run-it)
 
 ## The problem
 
@@ -56,41 +56,47 @@ Records are looked up by the address the email came from, not by a name or ID ty
 
 ## Results
 
-| What I checked | Result | Based on |
+| What I measured | Result | Tested on |
 |---|---|---|
-| Facts in the replies match the student record | **6 of 6** | 2 logged cases: one exam, one fee |
-| Student data used in a reply | **2 and 4 of 21 columns** | The same 2 cases |
-| Time from start to finish, including human review | **1 min 49 s** | 1 recorded run |
-| Data separation in the table above | **Holds** | The process and agent files in the solution package |
+| Emails put in the right category | **189 of 200** | 200 invented emails, 25 per category, including typos, Hinglish and indirect questions |
+| Replies whose facts match the student record | **35 of 35** | 5 replies for each of the 7 answerable categories |
+| Reject, Manual Handling, unknown sender and wrong-number cases handled correctly | **10 of 10 checks pass** | Routing checks on all 200 emails and 500 invented student records, with a stand-in for the model |
+| Full UiPath run, including human review | **1 min 49 s** | 1 recorded run |
 
-**How I tested:** I sent emails to a live Gmail inbox and ran them through the full process, using 20 invented student records. A script then compares the logged replies with the records and checks the data separation. You can run it without a UiPath account:
+**How I tested:** the [local runner](local-runner/helpdesk.py) takes the classification and reply prompts straight from the UiPath package and runs them on a small open model, Gemma 3 4B, on a laptop. The UiPath agents use GPT-4o, so these scores describe the prompts on Gemma, not the live UiPath process.
 
-```console
-$ python verify/check_claims.py
-PASS - Only the classifier receives the student's email text
-PASS - Records are looked up by the sender's address
-PASS - Only the extraction agent is connected to student records
-PASS - The reply agent receives the extracted fields and nothing else
-PASS - Administrator review comes before writing and sending
-PASS - Facts in the logged replies match the records: 6 of 6
-```
+**What it got wrong:** 5 of the 11 mistakes were general questions given a student category, such as "What time does the canteen close?" sorted as a hostel query. The fact check cannot catch a wrong category, which is why a person still reviews each reply. [Every result and every mistake is listed here](local-runner/results/summary.md).
 
-This is a small test of a working prototype, not an accuracy score. A 40-email labelled test across all 8 categories is [in progress](#in-progress).
+The UiPath package is checked separately. [`verify/check_claims.py`](verify/check_claims.py) confirms the data separation above and that both replies logged by the UiPath run match their records.
 
 ## In progress
 
-Version 1.0.0 runs end to end, from email to logged reply. Testing it showed me what to improve, and these updates are in progress:
+Version 1.0.0 in UiPath runs end to end, from email to logged reply. Testing it showed me what to improve. The updates below already work in the local runner, and moving them into the UiPath process is in progress:
 
-| Area | Version 1.0.0 | Update in progress |
+| Area | UiPath version 1.0.0 | Working in the local runner |
 |---|---|---|
-| Review decision | Approve, Reject and Manual Handling are saved, but all three continue to the reply | A gateway that stops rejected cases and sends manual ones to staff |
-| Reply preview | The administrator reviews the case before the reply is written | Show the drafted reply for approval before it is sent |
-| Unknown senders | "Student Not Found" follows the normal path | Route these cases to a person |
-| Starting a run | Started by hand, one email at a time | Start automatically when an email arrives |
-| Test data | All 20 sample students are marked not eligible for exams | Add eligible students and run the 40-email test |
-| Sender identity | Lookup trusts the sender's address | Add a sender check before any record is opened |
+| Review decision | Approve, Reject and Manual Handling all continue to the reply | Reject sends nothing, Manual Handling goes to staff |
+| Reply preview | The case is reviewed before the reply is written | The reviewer sees the finished reply |
+| Wrong facts | Relies on the reviewer | Numbers and statuses are checked against the record before review |
+| Unknown senders | Follow the normal path | Go to staff before any model is called |
+| Sender identity | Trusts the sender's address | Emails that fail the mail provider's check go to staff |
+| Starting a run | By hand, one email at a time | One call processes the whole inbox, once or on a schedule |
 
 ## Run it
+
+### Whole inbox, one command
+
+Needs Python 3.9+ and [Ollama](https://ollama.com) with `ollama pull gemma3:4b`. There is nothing else to install, and no email is sent.
+
+```console
+python local-runner/helpdesk.py              # process every new email and review each reply
+python local-runner/helpdesk.py --every 60   # check for new emails every 60 minutes
+python local-runner/test_helpdesk.py         # run the routing checks, no model needed
+```
+
+From Python it is one function: `process_inbox()`. Emails already in the log are skipped.
+
+### In UiPath
 
 **Demo:** [video on LinkedIn](https://www.linkedin.com/posts/sneha-ram-7a211239b_uipath-agenticautomation-rpa-activity-7433563059056734208-JJsP)
 

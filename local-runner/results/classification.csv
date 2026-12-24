@@ -1,0 +1,201 @@
+EmailID,Text,Expected,Predicted,Seconds
+1,Please check my eligibility for campus interviews.,Placement Status,Placement Status,5.2
+2,I am paying rent outside. Did I get the hostel or not?,Hostel Query,Hostel Query,5.8
+3,My scholarship covers part of the tuition. What amount is still due from me?,Fee Inquiry,Fee Inquiry,5.4
+4,Hostel application follow up.,Hostel Query,Hostel Query,4.8
+5,What percentage of lectures am I shown as present for?,Attendance Query,Attendance Query,4.7
+6,libary fine amount pls,Library Fine,Library Fine,4.6
+7,Is my hostel allotment done?,Hostel Query,Hostel Query,4.7
+8,My friends got their hall tickets and I did not. Am I barred from the exam?,Exam Eligibility,Exam Eligibility,4.8
+9,Is there any progress on my hostel application?,Hostel Query,Hostel Query,4.8
+10,mere fees ka status bata dijiye,Fee Inquiry,Fee Inquiry,4.7
+11,I want to know if I am short of attendance.,Attendance Query,Attendance Query,4.7
+12,Is there anything left to pay for this year?,Fee Inquiry,Fee Inquiry,4.6
+13,I would like to volunteer for the blood donation camp.,Other,Other,4.3
+14,I would like to verify my eligibility for the upcoming examinations.,Exam Eligibility,Exam Eligibility,4.6
+15,A company is visiting next week. Am I allowed to apply through the college?,Placement Status,Placement Status,4.8
+16,Am I allowed to sit for the end semester exam?,Exam Eligibility,Exam Eligibility,4.6
+17,Someone told me I am not eligible for exams. Is that true?,Exam Eligibility,Exam Eligibility,4.8
+18,Do you have a counsellor I can talk to?,Other,Other,4.5
+19,Did my attendance improve this month?,Attendance Query,Attendance Query,4.6
+20,Can I attend campus recruitment this year?,Placement Status,Exam Eligibility,4.8
+21,I need a study certificate for my passport application.,Certificate Request,Certificate Request,5.0
+22,When can I collect my bonafide?,Certificate Request,Certificate Request,5.0
+23,"Good morning, requesting my fee status. Regards.",Fee Inquiry,Fee Inquiry,4.8
+24,Have I been fined for late return of books?,Library Fine,Library Fine,3.9
+25,Please prepare a certificate confirming my course and year.,Certificate Request,Certificate Request,3.7
+26,sir mera placement status kya hai,Placement Status,Placement Status,3.6
+27,Can you tell me my hostel allotment status?,Hostel Query,Hostel Query,3.7
+28,sir i want to know my pending fees,Fee Inquiry,Fee Inquiry,3.6
+29,Requesting a bonafide certificate for a railway concession.,Certificate Request,Certificate Request,3.8
+30,Kindly inform me about my class attendance till date.,Attendance Query,Attendance Query,3.8
+31,What is my current attendance percentage?,Attendance Query,Attendance Query,3.8
+32,What is the syllabus for data structures?,Other,Other,4.3
+33,"Have rooms been given out, and am I one of them?",Hostel Query,Hostel Query,3.7
+34,The projector in room 204 is broken.,Other,Other,3.6
+35,I want a signed certificate of enrolment for an internship.,Certificate Request,Certificate Request,3.7
+36,Kindly confirm my library fine is zero.,Library Fine,Library Fine,3.9
+37,What time does the canteen close?,Other,Hostel Query,5.0
+38,"My library card is blocked, probably because of a fine. How much?",Library Fine,Library Fine,5.5
+39,Is my library account clear?,Library Fine,Library Fine,4.8
+40,Before I register for next semester I want to settle my account. How much is it?,Fee Inquiry,Fee Inquiry,4.6
+41,Is any library due stopping my no dues form?,Library Fine,Library Fine,3.9
+42,Do I meet the criteria to appear in the final examination?,Exam Eligibility,Exam Eligibility,3.8
+43,Please update my phone number in your system.,Other,Other,3.5
+44,I lost my bonafide certificate. Can I get another copy?,Certificate Request,Certificate Request,3.7
+45,Has my offer been recorded by the placement cell?,Placement Status,Placement Status,3.7
+46,Will I be able to take part in campus recruitment?,Placement Status,Placement Status,3.7
+47,Is my name in the list of students for campus hiring?,Placement Status,Placement Status,4.7
+48,How much attendance do I have this semester?,Attendance Query,Attendance Query,3.7
+49,My parents want to know if the hostel is confirmed.,Hostel Query,Hostel Query,3.7
+50,I think my attendance is wrong. Can you tell me the figure you have?,Attendance Query,Attendance Query,3.7
+51,My visa interview is next week and I need an official student certificate.,Certificate Request,Certificate Request,3.8
+52,Do I have a bed in the hostel this year?,Hostel Query,Hostel Query,3.6
+53,Kindly tell me my status with the training and placement office.,Placement Status,Placement Status,3.7
+54,I am from a different city and cannot visit the accounts office. What are my dues?,Fee Inquiry,Fee Inquiry,3.8
+55,Main exam de sakta hoon kya?,Exam Eligibility,Exam Eligibility,3.6
+56,I am still waiting for a hostel. Any update?,Hostel Query,Hostel Query,3.7
+57,placement ke liye eligible hoon kya,Placement Status,Placement Status,3.7
+58,Am I in the placement pool?,Placement Status,Placement Status,3.6
+59,Has my attendance gone above 75 percent?,Attendance Query,Attendance Query,4.2
+60,Is the gym open during holidays?,Other,Other,4.2
+61,Does my profile show as placed?,Placement Status,Placement Status,4.9
+62,Will the college let me take the end sem?,Exam Eligibility,Exam Eligibility,3.8
+63,Can the office give me a letter stating that I am enrolled in this college?,Certificate Request,Certificate Request,3.8
+64,Please share my attendance so I can plan my leave.,Attendance Query,Attendance Query,3.7
+65,I want to confirm my hostel allotment before I book my train.,Hostel Query,Hostel Query,3.7
+66,I think the library fined me by mistake. What amount do you see?,Library Fine,Library Fine,3.7
+67,How much have I paid so far?,Fee Inquiry,Fee Inquiry,3.6
+68,Requesting confirmation that I can attend the semester examination.,Exam Eligibility,Exam Eligibility,3.6
+69,Can you tell me whether I have been debarred from exams?,Exam Eligibility,Exam Eligibility,3.7
+70,exam eligiblity status plz,Exam Eligibility,Exam Eligibility,3.7
+71,Please issue a certificate proving I am a student here.,Certificate Request,Certificate Request,4.1
+72,Do your records show that I have been placed?,Placement Status,Placement Status,3.8
+73,I live far away and need campus accommodation. Has my room been approved?,Hostel Query,Hostel Query,3.7
+74,Please tell me whether I can move into the hostel.,Hostel Query,Hostel Query,3.7
+75,sir mera bonafide ban gaya kya,Certificate Request,Certificate Request,3.8
+76,My recruiter wants confirmation that I am eligible through campus.,Placement Status,Other,8.2
+77,I transferred 20000 yesterday. Please check my account and tell me the new balance.,Fee Inquiry,Fee Inquiry,5.5
+78,bonafied certificate required for education loan,Certificate Request,Certificate Request,4.7
+79,Could you tell me the status of my bonafide request?,Certificate Request,Certificate Request,5.4
+80,fee balnce pls,Fee Inquiry,Fee Inquiry,51388.2
+81,attendance kitna hai mera,Attendance Query,Attendance Query,5.7
+82,bus kitne baje aati hai,Other,Attendance Query,3.3
+83,I applied for accommodation in July and heard nothing.,Hostel Query,Hostel Query,3.4
+84,Can my parents visit the campus on Sunday?,Other,Hostel Query,3.7
+85,Could you send me my attendance record?,Attendance Query,Attendance Query,3.1
+86,I lost my water bottle near the sports ground.,Other,Other,3.5
+87,Do I need to pay anything to the library before clearance?,Library Fine,Library Fine,3.2
+88,Can I borrow more books or is there a fine pending?,Library Fine,Library Fine,3.2
+89,I missed some classes because of fever. Can I still write the finals?,Exam Eligibility,Exam Eligibility,3.3
+90,Has the warden approved my room?,Hostel Query,Hostel Query,3.3
+91,Need bonafide for opening a savings account.,Certificate Request,Certificate Request,3.4
+92,hostel mila kya mujhe,Hostel Query,Hostel Query,3.5
+93,Can I get the contact of the maths professor?,Other,Other,3.4
+94,I want to start a robotics club.,Other,Other,3.3
+95,Has my bonafide certificate been issued?,Certificate Request,Certificate Request,3.7
+96,Please let me know if the college has issued my bonafide.,Certificate Request,Certificate Request,3.9
+97,I need a bonafide certificate for my bank.,Certificate Request,Certificate Request,3.8
+98,Can I bring my bike to campus?,Other,Hostel Query,3.6
+99,"What is my status for the final exam, eligible or not eligible?",Exam Eligibility,Exam Eligibility,3.6
+100,How much fee do I still have to pay?,Fee Inquiry,Fee Inquiry,3.7
+101,I got an offer last month. Is my status updated to placed?,Placement Status,Placement Status,3.8
+102,"Need to know outstanding amount urgently, bank is asking for the education loan.",Fee Inquiry,Fee Inquiry,3.8
+103,Am I eligible for campus placements?,Placement Status,Placement Status,3.7
+104,Please tell me my pending library dues.,Library Fine,Library Fine,3.7
+105,My mentor asked for my attendance figure. Please provide it.,Attendance Query,Attendance Query,3.6
+106,Can you confirm that the college received my money?,Fee Inquiry,Fee Inquiry,3.7
+107,What is my overdue book charge?,Library Fine,Library Fine,3.3
+108,Where is the lost and found office?,Other,Other,2.4
+109,Please confirm if I can sit for placements.,Placement Status,Placement Status,2.5
+110,Do I have any library fine?,Library Fine,Library Fine,2.6
+111,I forgot my wifi password.,Other,Other,2.7
+112,Can I register for the placement drive?,Placement Status,Placement Status,2.8
+113,How do I change my branch from civil to computer science?,Other,Other,3.4
+114,Is my attendance updated after the sports event?,Attendance Query,Attendance Query,3.4
+115,Have I been allotted a hostel room?,Hostel Query,Hostel Query,2.8
+116,The bank rejected my papers because the bonafide is missing. Please issue one.,Certificate Request,Certificate Request,3.0
+117,Why can I not see the placement drive? Am I not eligible?,Placement Status,Placement Status,2.8
+118,For my scholarship form I need proof of enrolment from the college.,Certificate Request,Certificate Request,2.7
+119,I applied for a bonafide last week. Is it ready?,Certificate Request,Certificate Request,2.7
+120,I need my present percentage for a form.,Attendance Query,Fee Inquiry,2.7
+121,What do I have to pay for the overdue books?,Library Fine,Library Fine,2.6
+122,I did not get any mail about hostel. Am I allotted?,Hostel Query,Hostel Query,2.7
+123,I was marked absent by mistake twice. What does my attendance show now?,Attendance Query,Attendance Query,2.7
+124,Is tomorrow a holiday?,Other,Attendance Query,2.9
+125,sir hostel ka kya hua,Hostel Query,Hostel Query,2.6
+126,"Fees related query: total, paid, balance please.",Fee Inquiry,Fee Inquiry,2.8
+127,Please tell me my total fee and the remaining balance.,Fee Inquiry,Fee Inquiry,2.6
+128,"The payment portal is showing an error, so please email me my due amount.",Fee Inquiry,Fee Inquiry,2.6
+129,There is no drinking water on the third floor.,Other,Other,2.7
+130,attendence percentage pls,Attendance Query,Attendance Query,2.9
+131,Am I still allowed to sit for more companies?,Placement Status,Placement Status,3.2
+132,Please check if my name is on the list of students allowed to take the exam.,Exam Eligibility,Exam Eligibility,3.3
+133,The app does not show my attendance. Can you email it?,Attendance Query,Attendance Query,3.1
+134,Exams start Monday. I need to know if I qualify to sit them.,Exam Eligibility,Exam Eligibility,3.0
+135,Library dues status please.,Library Fine,Library Fine,2.9
+136,sir plz tell my attendance,Attendance Query,Attendance Query,3.0
+137,I am worried I will not be permitted to write the end term papers.,Exam Eligibility,Exam Eligibility,3.1
+138,What do I owe the accounts section?,Fee Inquiry,Fee Inquiry,2.9
+139,Am I detained this semester or can I write the papers?,Exam Eligibility,Exam Eligibility,3.0
+140,When will I know if I got a room in the boys hostel?,Hostel Query,Hostel Query,3.2
+141,The librarian said there is a penalty on my account. How much is it?,Library Fine,Library Fine,3.2
+142,Book returned on the 5th. Any fine?,Library Fine,Library Fine,3.0
+143,What is my placement status?,Placement Status,Placement Status,2.9
+144,Is my hall ticket blocked?,Exam Eligibility,Hostel Query,3.0
+145,hi sir fees kitna baki hai mera?,Fee Inquiry,Fee Inquiry,3.0
+146,Has the placement cell marked me as eligible?,Placement Status,Placement Status,2.9
+147,I want to complain about a teacher.,Other,Other,2.3
+148,Can I afford to miss two more classes? Tell me my attendance first.,Attendance Query,Attendance Query,2.2
+149,placment status pls,Placement Status,Placement Status,2.4
+150,"Attendance status please, thank you.",Attendance Query,Attendance Query,2.5
+151,Will I be charged a late penalty? First tell me how much tuition is unpaid.,Fee Inquiry,Library Fine,2.7
+152,Who do I contact about ragging?,Other,Other,2.3
+153,Kindly issue a transfer certificate as I am changing college.,Certificate Request,Certificate Request,2.5
+154,Is there an outstanding amount for borrowed books?,Library Fine,Library Fine,2.4
+155,meri attendance check karke batao,Attendance Query,Attendance Query,2.7
+156,"I paid an instalment last week, has it been updated on your side?",Fee Inquiry,Fee Inquiry,2.7
+157,Thank you for your help yesterday.,Other,Other,4.3
+158,How do I get a character certificate?,Certificate Request,Certificate Request,2.4
+159,How much is the late fee on my library books?,Library Fine,Library Fine,2.6
+160,I got a message saying my dues are pending but I think I paid everything.,Fee Inquiry,Library Fine,2.5
+161,library fine kitna hai,Library Fine,Library Fine,2.5
+162,bonafide chahiye sir urgent,Certificate Request,Certificate Request,2.4
+163,sir mera library ka fine bata do,Library Fine,Library Fine,2.5
+164,Placement eligibility confirmation needed.,Placement Status,Placement Status,2.3
+165,Is there any problem with my exam eligibility?,Exam Eligibility,Exam Eligibility,2.4
+166,I need a document from the college that says I study here.,Certificate Request,Certificate Request,2.2
+167,hostle room status plz,Hostel Query,Hostel Query,2.2
+168,I returned a book late. What is the charge?,Library Fine,Library Fine,2.4
+169,Certificate request for hostel subsidy from the government.,Certificate Request,Certificate Request,2.4
+170,How many percent of classes have I attended?,Attendance Query,Attendance Query,2.3
+171,can i give exam or not sir,Exam Eligibility,Exam Eligibility,2.5
+172,I have submitted all assignments. Does that make me eligible to appear for the exam?,Exam Eligibility,Exam Eligibility,2.8
+173,"Tell me if I can appear for the exam, my parents are asking.",Exam Eligibility,Exam Eligibility,2.9
+174,Is my certificate issued or still pending?,Certificate Request,Certificate Request,2.6
+175,I want to clear my library penalty today. Please share the amount.,Library Fine,Library Fine,2.7
+176,When is the annual fest?,Other,Other,2.5
+177,Has the department cleared me for the semester exams?,Exam Eligibility,Exam Eligibility,2.9
+178,I want to know if I qualify for the upcoming job drive on campus.,Placement Status,Placement Status,3.0
+179,Status of my accommodation request please.,Hostel Query,Hostel Query,2.8
+180,Can you check if I have a hostel seat?,Hostel Query,Hostel Query,2.8
+181,Please confirm whether I am eligible for the exams.,Exam Eligibility,Exam Eligibility,2.8
+182,My father wants to clear my dues this week. What is the pending amount?,Fee Inquiry,Fee Inquiry,3.1
+183,When was my last fee payment recorded?,Fee Inquiry,Fee Inquiry,2.8
+184,Please check my library penalty.,Library Fine,Library Fine,2.7
+185,Is my tuition fully paid?,Fee Inquiry,Fee Inquiry,2.7
+186,How much do I owe the library?,Library Fine,Library Fine,2.9
+187,Did my hostel request go through?,Hostel Query,Hostel Query,3.1
+188,How can I join the football team?,Other,Other,2.9
+189,I kept a book for an extra month. What penalty do I have?,Library Fine,Library Fine,3.0
+190,Will I get my admit card or am I debarred?,Exam Eligibility,Exam Eligibility,2.6
+191,Kindly share the breakup of what I have paid and what is due.,Fee Inquiry,Fee Inquiry,2.4
+192,What attendance have the teachers uploaded for me?,Attendance Query,Attendance Query,2.3
+193,sir mera admit card aayega ya nahi,Exam Eligibility,Exam Eligibility,2.3
+194,Am I on the waiting list for the hostel?,Hostel Query,Hostel Query,2.3
+195,The air conditioner in the seminar hall is not working.,Other,Other,2.6
+196,How regular have I been according to your records?,Attendance Query,Attendance Query,3.0
+197,I was in hospital for a week. How low has my attendance become?,Attendance Query,Attendance Query,2.6
+198,What is the status of my hostel application?,Hostel Query,Hostel Query,2.6
+199,My laptop is not connecting to the campus network.,Other,Other,2.4
+200,What does the placement cell have against my name?,Placement Status,Placement Status,2.7

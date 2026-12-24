@@ -1,0 +1,281 @@
+EmailID,Category,Fields,Reply,Errors,Seconds
+3,Fee Inquiry,"{'FeeTotal': '90000', 'FeePaid': '90000', 'FeeBalance': '0', 'LastPaymentDate': '7 February 2026'}","Subject: Fee Status Confirmation
+
+Body:
+Dear Student,
+
+This email confirms that your fee payment of 90000 is up to date. Your fee total was 90000 and your fee balance is 0. The last payment was made on 7 February 2026.
+
+Best Regards, T&S Institute",,11.6
+12,Fee Inquiry,"{'FeeTotal': '120000', 'FeePaid': '42529', 'FeeBalance': '77471', 'LastPaymentDate': '15 April 2026'}","Subject: Regarding Your Fee Balance
+
+Body:
+Dear Student,
+
+This email is to inform you that the total fee is 120000. You have paid 42529, and a balance of 77471 remains outstanding. Your last payment was made on 15 April 2026.
+
+Best Regards, T&S Institute",,14.0
+23,Fee Inquiry,"{'FeeTotal': '90000', 'FeePaid': '26736', 'FeeBalance': '63264', 'LastPaymentDate': '25 January 2026'}","Subject: Fee Balance Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your outstanding fee balance is 63264. Your total fee is 90000, and you have paid 26736 as of January 25, 2026.
+
+Best Regards, T&S Institute",,11.9
+28,Fee Inquiry,"{'FeeTotal': '120000', 'FeePaid': '120000', 'FeeBalance': '0', 'LastPaymentDate': '11 May 2026'}","Subject: Fee Status Confirmation
+
+Body:
+Dear Student,
+
+This email confirms that the total fee of 120000 is fully paid. The fee paid is 120000 and the fee balance is 0. Your last payment was made on 11 May 2026.
+
+Best Regards, T&S Institute",,11.2
+54,Fee Inquiry,"{'FeeTotal': '120000', 'FeePaid': '23869', 'FeeBalance': '96131', 'LastPaymentDate': '14 February 2026'}","Subject: Regarding Your Fee Balance
+
+Body:
+Dear Student,
+
+This email is to inform you that your total fee is 120000. You have paid 23869, and the remaining balance is 96131. Your last payment was made on 14 February 2026.
+
+Best Regards, T&S Institute",,12.0
+8,Exam Eligibility,"{'AttendancePercentage': '78', 'ExamEligibility': 'Eligible'}","Subject: Regarding Your Course Status
+
+Body:
+Dear Student,
+
+We are writing to inform you that your attendance percentage is 78% and you are currently eligible for the upcoming exam.
+
+Best Regards, T&S Institute",,7.5
+14,Exam Eligibility,"{'AttendancePercentage': '71', 'ExamEligibility': 'Not Eligible'}","Subject: Regarding Your Exam Eligibility
+
+Body:
+Dear Student,
+
+We are writing to inform you that due to your current attendance percentage of 71%, you are currently not eligible for the upcoming exam.
+
+Best Regards, T&S Institute",,7.5
+16,Exam Eligibility,"{'AttendancePercentage': '74', 'ExamEligibility': 'Not Eligible'}","Subject: Regarding Your Exam Eligibility
+
+Body:
+Dear Student,
+
+We are writing to inform you that your attendance percentage is 74%. As a result, you are currently not eligible for the exam.
+
+Best Regards, T&S Institute",,8.0
+17,Exam Eligibility,"{'AttendancePercentage': '83', 'ExamEligibility': 'Eligible'}","Subject: Regarding Your Course Status
+
+Body:
+Dear Student,
+
+We are pleased to inform you that your attendance percentage is 83% and you are eligible for the upcoming exam.
+
+Best Regards, T&S Institute",,7.3
+42,Exam Eligibility,"{'AttendancePercentage': '69', 'ExamEligibility': 'Not Eligible'}","Subject: Regarding Your Exam Eligibility
+
+Body:
+Dear Student,
+
+We are writing to inform you that your attendance percentage is 69%. As a result, you are currently not eligible for the upcoming exam.
+
+Best Regards, T&S Institute",,8.4
+5,Attendance Query,{'AttendancePercentage': '53'},"Subject: Attendance Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your current attendance percentage is 53%.
+
+Best Regards, T&S Institute",,6.6
+11,Attendance Query,{'AttendancePercentage': '90'},"Subject: Attendance Update
+
+Body:
+Dear Student,
+
+This email confirms your attendance percentage of 90.
+
+Best Regards, T&S Institute",,6.1
+19,Attendance Query,{'AttendancePercentage': '86'},"Subject: Attendance Update
+
+Body:
+Dear Student,
+
+This email confirms your current attendance percentage is 86%.
+
+Best Regards, T&S Institute",,5.9
+31,Attendance Query,{'AttendancePercentage': '82'},"Subject: Attendance Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your current attendance percentage is 82%.
+
+Best Regards, T&S Institute",,6.2
+48,Attendance Query,{'AttendancePercentage': '73'},"Subject: Attendance Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your current attendance percentage is 73%.
+
+Best Regards, T&S Institute",,6.0
+21,Certificate Request,{'BonafideIssued': 'Not issued'},"Subject: Regarding Bonafide Certificate
+
+Body:
+Dear Student,
+
+We regret to inform you that your Bonafide certificate has not been issued at this time.
+
+Best Regards, T&S Institute",,6.8
+22,Certificate Request,{'BonafideIssued': 'Not issued'},"Subject: Regarding Bonafide Certificate
+
+Body:
+Dear Student,
+
+We regret to inform you that your Bonafide certificate has not been issued at this time.
+
+Best Regards, T&S Institute",,4.9
+25,Certificate Request,{'BonafideIssued': 'Not issued'},"Subject: Regarding Bonafide Certificate
+
+Body:
+Dear Student,
+
+We regret to inform you that your Bonafide certificate has not been issued at this time.
+
+Best Regards, T&S Institute",,5.1
+29,Certificate Request,{'BonafideIssued': 'Not issued'},"Subject: Regarding Bonafide Certificate
+
+Body:
+Dear Student,
+
+We regret to inform you that your Bonafide certificate has not been issued at this time.
+
+Best Regards, T&S Institute",,5.2
+35,Certificate Request,{'BonafideIssued': 'Not issued'},"Subject: Regarding Bonafide Certificate
+
+Body:
+Dear Student,
+
+We regret to inform you that your Bonafide certificate has not been issued at this time.
+
+Best Regards, T&S Institute",,4.8
+2,Hostel Query,{'HostelStatus': 'Not Applied'},"Subject: Hostel Application Status
+
+Body:
+Dear Student,
+
+This email confirms that you have not yet applied for accommodation in our hostel. If you are interested in applying, please do so through the standard application process.
+
+Best Regards, T&S Institute",,8.6
+4,Hostel Query,{'HostelStatus': 'Allotted'},"Subject: Hostel Allocation Confirmation
+
+Body:
+Dear Student,
+
+We are pleased to confirm that your hostel accommodation has been allotted.
+
+Best Regards, T&S Institute",,5.7
+7,Hostel Query,{'HostelStatus': 'Allotted'},"Subject: Hostel Allocation Confirmation
+
+Body:
+Dear Student,
+
+We are pleased to confirm that your hostel accommodation has been allotted.
+
+Best Regards, T&S Institute",,4.1
+9,Hostel Query,{'HostelStatus': 'Not Applied'},"Subject: Hostel Application Status
+
+Body:
+Dear Student,
+
+This email confirms that you have not yet applied for accommodation in our hostel. If you are interested in applying, please do so through the standard application process.
+
+Best Regards, T&S Institute",,8.1
+27,Hostel Query,{'HostelStatus': 'Waiting'},"Subject: Hostel Status Update
+
+Body:
+Dear Student,
+
+We are currently waiting on final confirmation for your hostel assignment. We will notify you as soon as the status is confirmed.
+
+Best Regards, T&S Institute",,7.1
+6,Library Fine,{'LibraryFine': '200'},"Subject: Library Fine Payment
+
+Body:
+Dear Student,
+
+This email is regarding a library fine of 200. Please remit payment as soon as possible to resolve this matter.
+
+Best Regards, T&S Institute",,7.1
+24,Library Fine,{'LibraryFine': '0'},"Subject: Library Account Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your library account currently has a balance of 0.
+
+Best Regards, T&S Institute",,6.4
+36,Library Fine,{'LibraryFine': '50'},"Subject: Library Fine Payment
+
+Body:
+Dear Student,
+
+This email is regarding a library fine of $50. Please remit payment as soon as possible to resolve this matter.
+
+Best Regards, T&S Institute",,7.3
+38,Library Fine,{'LibraryFine': '200'},"Subject: Library Fine Payment
+
+Body:
+Dear Student,
+
+This email is regarding a library fine of 200. Please remit payment as soon as possible to resolve this matter.
+
+Best Regards, T&S Institute",,8.2
+39,Library Fine,{'LibraryFine': '0'},"Subject: Library Account Update
+
+Body:
+Dear Student,
+
+This email is to inform you that your library account currently has a balance of 0.
+
+Best Regards, T&S Institute",,6.7
+1,Placement Status,{'PlacementStatus': 'Placed'},"Subject: Update on Your Placement Status
+
+Body:
+Dear Student,
+
+We are pleased to inform you that you have been successfully placed.
+
+Best Regards, T&S Institute",,5.8
+15,Placement Status,{'PlacementStatus': 'Not Eligible'},"Subject: Regarding Your Placement Status
+
+Body:
+Dear Student,
+
+We are writing to inform you that you are currently not eligible for placement services at this time.
+
+Best Regards, T&S Institute",,6.8
+26,Placement Status,{'PlacementStatus': 'Eligible'},"Subject: Regarding Your Placement Status
+
+Body:
+Dear Student,
+
+We are pleased to inform you that you are eligible for placement.
+
+Best Regards, T&S Institute",,5.8
+45,Placement Status,{'PlacementStatus': 'Eligible'},"Subject: Regarding Your Placement Status
+
+Body:
+Dear Student,
+
+We are pleased to inform you that you are eligible for placement.
+
+Best Regards, T&S Institute",,4.3
+46,Placement Status,{'PlacementStatus': 'Not Eligible'},"Subject: Regarding Your Placement Status
+
+Body:
+Dear Student,
+
+We are writing to inform you that you are currently not eligible for placement services at this time.
+
+Best Regards, T&S Institute",,7.1
